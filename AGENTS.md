@@ -207,8 +207,9 @@ Makefile
 ## Focus shorthand routing contract
 
 In focus mode, a bare line (no leading `.`/`@`/`/`/`(` — see
-`is_focus_shorthand_command`) is dispatched as a direct local Scheme call, not
-as raw Scheme source. `dispatch::handle_focus_shorthand` runs, in order:
+`is_focus_shorthand_command`) is dispatched through the avatar's
+`run-command` grammar, not as raw Scheme source. `dispatch::handle_focus_shorthand`
+runs, in order:
 
 1. `scheme::expand` — resolves any embedded `(...)` sub-expressions first
    (unchanged, works the same in and out of focus mode).
@@ -218,12 +219,15 @@ as raw Scheme source. `dispatch::handle_focus_shorthand` runs, in order:
 3. `scheme::split_words` — a quote-aware whitespace tokenizer. A `"..."` span
    collapses into one token; otherwise words split on whitespace. Bare `'` has
    no special meaning (so apostrophes like "don't" stay literal).
-4. `scheme::call_shorthand` — word 1 is the Scheme function name (the local
-   zscheme avatar's verb, e.g. `say`, `go`, `forge`), the rest are passed as
-   literal positional arguments via a synthetic AST (the same trick
-   `call_event` uses), never re-parsed as Scheme source. So bare words are
-   never looked up as symbols and never need quoting: `put lamp in kiste`,
-   `forge lamp named Brass Lamp`.
+4. `scheme::call_command_line` — calls the zscheme avatar's `run-command`
+   with every word as a literal positional argument via a synthetic AST (the
+   same trick `call_event` uses), never re-parsed as Scheme source. So bare
+   words are never looked up as symbols and never need quoting: `put lamp in
+   kiste`, `forge lamp named Brass Lamp`. Word 1 is the verb: known local
+   verbs call their handler, a leading-colon verb is a direct method on the
+   current room, and an unknown verb treats the remaining words as one object
+   phrase (`mint bardisk`), falling back to the current room with those words
+   as arguments when no object matches.
 
 Unquoted words get the same literal-recognition `eval_atom` gives real Scheme
 atoms: `i64`/`f64` numbers, `#t`/`true`/`#f`/`false`, `nil`/`()`, else a plain
@@ -244,7 +248,7 @@ spliced as one word.
 Commands with a leading colon are direct methods on the focused room/target,
 such as `:prop name Garden`, `:prop description ...`, and `:look`. The leading
 colon is stripped only from the verb sent on the wire; it still controls
-routing.
+routing. `run-command` handles this before command-grammar lookup.
 
 Avatar object verbs dispatch through zscheme's `(command object method .
 params)` boundary. It resolves against the room's children (`who`, `agents`,

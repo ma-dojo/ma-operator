@@ -272,7 +272,7 @@ pub async fn expand(
     Ok(result)
 }
 
-/// Split already-expanded shorthand text into words for `call_shorthand`.
+/// Split already-expanded shorthand text into words for `call_command_line`.
 ///
 /// A `"..."` span (escape-aware, `\"` for a literal quote) collapses to one
 /// token flagged as quoted; every other run of non-whitespace characters is
@@ -352,22 +352,26 @@ fn shorthand_arg_val(word: String, was_quoted: bool) -> SchemeVal {
     }
 }
 
-/// Call a focus-shorthand command directly: `head` is the Scheme function
-/// name, `args` the pre-tokenized remaining words (see `split_words`).
+/// Dispatch a focus-shorthand line through the avatar's `run-command`
+/// entry point, with the pre-tokenized words (see `split_words`).
+///
+/// Word 1 is the verb. `run-command` resolves known local commands, leading
+/// colon methods on the current room, and unknown verbs (the remaining words
+/// form an object phrase, falling back to the room with those words as
+/// arguments).
 ///
 /// Argument values are placed in a child environment and referenced by a
 /// fixed AST, the same trick `call_event` uses — words are never re-parsed
 /// or re-serialised as Scheme source, so none of them need quoting to avoid
 /// being looked up as a symbol.
-pub async fn call_shorthand(
-    head: &str,
-    args: Vec<(String, bool)>,
+pub async fn call_command_line(
+    words: Vec<(String, bool)>,
     state: &AppState,
     config: RwSignal<OperatorConfig>,
 ) -> Result<SchemeVal, String> {
     let env = Env::extend(&get_env());
-    let mut call = vec![parser::SchemeExpr::Atom(head.to_string())];
-    for (i, (word, was_quoted)) in args.into_iter().enumerate() {
+    let mut call = vec![parser::SchemeExpr::Atom("run-command".to_string())];
+    for (i, (word, was_quoted)) in words.into_iter().enumerate() {
         let name = format!("__ma_arg_{i}");
         env.define(name.clone(), shorthand_arg_val(word, was_quoted));
         call.push(parser::SchemeExpr::Atom(name));
@@ -591,6 +595,31 @@ mod tests {
         let value = block_on(call_content("", "avatar-bootstrap", &[], &state, config))
             .expect("loaded local function is callable");
         assert!(matches!(value, SchemeVal::Str(ref text) if text == "ready"));
+    }
+
+    #[test]
+    fn call_command_line_passes_all_words_to_run_command() {
+        let _owner = Owner::new();
+        let state = AppState::new();
+        let config = RwSignal::new(OperatorConfig::new());
+        init_session_env();
+
+        block_on(load_content(
+            "(define (run-command verb . rest) (cons verb rest))",
+            &state,
+            config,
+        ))
+        .expect("local source loads");
+
+        let words = split_words("mint bardisk");
+        let value =
+            block_on(call_command_line(words, &state, config)).expect("command line dispatches");
+        let SchemeVal::List(items) = value else {
+            panic!("expected a list, got {}", value.display());
+        };
+        assert_eq!(items.len(), 2);
+        assert!(matches!(&items[0], SchemeVal::Str(s) if s == "mint"));
+        assert!(matches!(&items[1], SchemeVal::Str(s) if s == "bardisk"));
     }
 
     #[test]

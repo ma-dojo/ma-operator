@@ -204,7 +204,7 @@ fn handle_input_line(
         return;
     }
 
-    // Focus shorthand: unqualified words become a direct word-list call.
+    // Focus shorthand: unqualified words go through the avatar command grammar.
     if state.focus_actor.get_untracked().is_some() && is_focus_shorthand_command(trimmed) {
         let line = trimmed.to_string();
         let state2 = state.clone();
@@ -332,9 +332,10 @@ async fn expand_and_dispatch(
     ))
 }
 
-/// Expand embedded `(...)`, unalias `@targets`, split into words, and call
-/// the first word as a Scheme function with the rest as literal arguments —
-/// never re-parsed as Scheme source, so no word needs quoting.
+/// Expand embedded `(...)`, unalias `@targets`, split into words, and
+/// dispatch the line through the avatar's `run-command` grammar with the
+/// words as literal arguments — never re-parsed as Scheme source, so no word
+/// needs quoting.
 async fn handle_focus_shorthand(
     line: String,
     state: &AppState,
@@ -360,12 +361,11 @@ async fn handle_focus_shorthand(
             return;
         }
     };
-    let mut words = crate::scheme::split_words(&resolved);
+    let words = crate::scheme::split_words(&resolved);
     if words.is_empty() {
         return;
     }
-    let (head, _) = words.remove(0);
-    match crate::scheme::call_shorthand(&head, words, state, config).await {
+    match crate::scheme::call_command_line(words, state, config).await {
         Ok(value) => {
             if should_display_scheme_value(&value) && !state.was_cancelled_since(cancel_epoch) {
                 state.push_output(value.display());
