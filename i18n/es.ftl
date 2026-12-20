@@ -258,7 +258,7 @@ help-ma-intro = La sala 間 es el espacio entre identidades 間. ma permite que 
 help-ma-command =   .ma: did:ma:… / .ma   selecciona o publica mediante tu runtime 間 de confianza
 help-ma-publish =   .my.identity!publish @ma     publicar tu documento DID para que otros resuelvan tus claves y tu endpoint
 help-ma-security = El límite de confianza más claro es tu propio runtime 間 con tu propio IPFS Desktop/Kubo. Un publisher remoto puede ser útil, pero entonces dependes del servicio de otra persona.
-help-ma-links = IPFS Desktop: https://docs.ipfs.tech/install/ipfs-desktop/  間 runtime: https://github.com/bahner/ma-runtime
+help-ma-links = IPFS Desktop: https://docs.ipfs.tech/install/ipfs-desktop/  間 runtime: https://github.com/ma-dojo/rust-ma-runtime
 help-ma-entry-topic =   .help/ma/entry             cómo entrar en la sala 間
 
 # ── Help text — ma-space entry ────────────────────────────────────────────
@@ -434,11 +434,11 @@ help-header-zscheme-topic = ── zscheme ────────────�
 help-zscheme-intro = zscheme evalúa expresiones Scheme incrustadas en comandos de operator e inserta el resultado en la línea antes de enviarla.
 help-zscheme-inline =   > say 7 + 5 = (+ 7 5)    ejemplo en línea; envía "say 7 + 5 = 12"
 help-zscheme-define =   (define x 12)             las definiciones persisten durante la sesión actual
-help-zscheme-doc = Documentación: https://github.com/bahner/rust-ma-zscheme
+help-zscheme-doc = Documentación: https://github.com/ma-dojo/rust-ma-zscheme
 
 
 help-aliases-qr =   .my.aliases.<name>!qr         open camera QR input and set alias/value
 
 passphrase-placeholder = This password is your only defense against the Dark Arts!
 error-passphrase-too-short = passphrase must be at least 20 characters
-profile-empty-z-warning = Advertencia: .z está vacío — tu perfil no puede funcionar sin una fuente zscheme. Consulta https://github.com/bahner/zscheme
+profile-empty-z-warning = Advertencia: .z está vacío — tu perfil no puede funcionar sin una fuente zscheme. Consulta https://github.com/ma-dojo/zscheme

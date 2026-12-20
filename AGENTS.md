@@ -698,7 +698,7 @@ then lazily fetches the manifest and replaces `.z.*`. When `.my.z` is absent,
 
 An empty `.z` clears `.my.z` and prints a warning. `.ma` still publishes the
 profile, while `.z!publish` fails the command. A profile cannot work without a
-zscheme source; see https://github.com/bahner/zscheme.
+zscheme source; see https://github.com/ma-dojo/zscheme.
 
 Normal startup never probes localhost, except when the operator page itself is
 served from `http://localhost` or `http://127.0.0.1`: login then makes one silent
@@ -1059,7 +1059,7 @@ manifest CID. It is not secret, however. The trusted runtime sees `from=did:…`
 alongside each stored CID, and IPFS providers or network observers can correlate
 traffic. Never store passwords, keys, or other secrets in `.z`; use `.my.*`.
 An empty `.z` clears `.my.z` and prints a warning linking to
-https://github.com/bahner/zscheme.
+https://github.com/ma-dojo/zscheme.
 
 ---
 

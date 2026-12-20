@@ -265,7 +265,7 @@ help-ma-intro = Ụlọ 間 bụ oghere dị n’etiti njirimara 間. 間 na-eme
 help-ma-command =   .ma: did:ma:… / .ma   họrọ ma ọ bụ bipụta site na 間 runtime gị a tụkwasịrị obi
 help-ma-publish =   .my.identity!publish @ma     bipụta akwụkwọ DID gị ka ndị ọzọ nwee ike ịchọta igodo gị na endpoint gị
 help-ma-security = Oke ntụkwasị obi kacha doo anya bụ 間 runtime nke gị na IPFS Desktop/Kubo nke gị. Publisher dị anya nwere ike ịba uru, mana mgbe ahụ ị na-adabere na ọrụ onye ọzọ.
-help-ma-links = IPFS Desktop: https://docs.ipfs.tech/install/ipfs-desktop/  間 runtime: https://github.com/bahner/ma-runtime
+help-ma-links = IPFS Desktop: https://docs.ipfs.tech/install/ipfs-desktop/  間 runtime: https://github.com/ma-dojo/rust-ma-runtime
 help-ma-entry-topic =   .help/ma/entry             otu esi abanye n’ụlọ 間
 
 # ── Help text — ma-space entry ────────────────────────────────────────────
@@ -444,11 +444,11 @@ help-header-zscheme-topic = ── zscheme ────────────�
 help-zscheme-intro = zscheme na-enyocha okwu Scheme etinyere n’iwu operator ma tinye nsonaazụ ya n’ahịrị tupu ezipu ya.
 help-zscheme-inline =   > say 7 + 5 = (+ 7 5)    atụ n’ime ahịrị; na-eziga "say 7 + 5 = 12"
 help-zscheme-define =   (define x 12)             nkọwa na-adịgide n’oge nnọkọ nbanye ugbu a
-help-zscheme-doc = Akwụkwọ: https://github.com/bahner/rust-ma-zscheme
+help-zscheme-doc = Akwụkwọ: https://github.com/ma-dojo/rust-ma-zscheme
 
 
 help-aliases-qr =   .my.aliases.<name>!qr         open camera QR input and set alias/value
 
 passphrase-placeholder = This password is your only defense against the Dark Arts!
 error-passphrase-too-short = passphrase must be at least 20 characters
-profile-empty-z-warning = Ịdọ aka ná ntị: .z tọgbọrọ chakoo — profaịlụ gị enweghị ike ịrụ ọrụ na-enweghị isi iyi zscheme. Lelee https://github.com/bahner/zscheme
+profile-empty-z-warning = Ịdọ aka ná ntị: .z tọgbọrọ chakoo — profaịlụ gị enweghị ike ịrụ ọrụ na-enweghị isi iyi zscheme. Lelee https://github.com/ma-dojo/zscheme

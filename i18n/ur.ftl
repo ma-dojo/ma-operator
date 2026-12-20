@@ -265,7 +265,7 @@ help-ma-intro = 間 کمرہ 間 شناختوں کے درمیان کی جگہ ہ
 help-ma-command =   .ma: did:ma:… / .ma   اپنا قابلِ اعتماد 間 runtime منتخب کریں یا اس کے ذریعے شائع کریں
 help-ma-publish =   .my.identity!publish @ma     اپنا DID دستاویز شائع کرو تاکہ دوسرے تمہاری keys اور endpoint حل کر سکیں
 help-ma-security = اعتماد کی سب سے واضح حد تمہارا اپنا 間 runtime ہے، اپنے IPFS Desktop/Kubo کے ساتھ۔ دور کا publisher مفید ہو سکتا ہے، مگر پھر تم کسی اور کی خدمت پر انحصار کرتے ہو۔
-help-ma-links = IPFS Desktop: https://docs.ipfs.tech/install/ipfs-desktop/  間 runtime: https://github.com/bahner/ma-runtime
+help-ma-links = IPFS Desktop: https://docs.ipfs.tech/install/ipfs-desktop/  間 runtime: https://github.com/ma-dojo/rust-ma-runtime
 help-ma-entry-topic =   .help/ma/entry             間 کمرے میں داخل ہونے کا طریقہ
 
 # ── Help text — ma-space entry ────────────────────────────────────────────
@@ -444,11 +444,11 @@ help-header-zscheme-topic = ── zscheme ────────────�
 help-zscheme-intro = zscheme operator کمانڈز میں شامل Scheme اظہارات کو پرکھتا ہے اور بھیجنے سے پہلے نتیجہ اسی لائن میں جوڑ دیتا ہے۔
 help-zscheme-inline =   > say 7 + 5 = (+ 7 5)    اِن لائن مثال؛ "say 7 + 5 = 12" بھیجتا ہے
 help-zscheme-define =   (define x 12)             تعریفیں موجودہ لاگ اِن سیشن میں برقرار رہتی ہیں
-help-zscheme-doc = دستاویزات: https://github.com/bahner/rust-ma-zscheme
+help-zscheme-doc = دستاویزات: https://github.com/ma-dojo/rust-ma-zscheme
 
 
 help-aliases-qr =   .my.aliases.<name>!qr         open camera QR input and set alias/value
 
 passphrase-placeholder = This password is your only defense against the Dark Arts!
 error-passphrase-too-short = passphrase must be at least 20 characters
-profile-empty-z-warning = انتباہ: .z خالی ہے — آپ کا پروفائل zscheme ماخذ کے بغیر کام نہیں کر سکتا۔ دیکھیں https://github.com/bahner/zscheme
+profile-empty-z-warning = انتباہ: .z خالی ہے — آپ کا پروفائل zscheme ماخذ کے بغیر کام نہیں کر سکتا۔ دیکھیں https://github.com/ma-dojo/zscheme

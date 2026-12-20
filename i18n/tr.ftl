@@ -265,7 +265,7 @@ help-ma-intro = 間 odası, 間 kimlikleri arasındaki alandır. ma bu kimlikler
 help-ma-command =   .ma: did:ma:… / .ma   güvendiğin 間 runtime'ı seç veya onun üzerinden yayınla
 help-ma-publish =   .my.identity!publish @ma     başkaları anahtarlarını ve endpoint’ini çözebilsin diye DID belgeni yayımla
 help-ma-security = En açık güven sınırı, kendi IPFS Desktop/Kubo’nla birlikte kendi 間 runtime’ındır. Uzak bir publisher yararlı olabilir, ama o zaman başkasının hizmetine güvenirsin.
-help-ma-links = IPFS Desktop: https://docs.ipfs.tech/install/ipfs-desktop/  間 runtime: https://github.com/bahner/ma-runtime
+help-ma-links = IPFS Desktop: https://docs.ipfs.tech/install/ipfs-desktop/  間 runtime: https://github.com/ma-dojo/rust-ma-runtime
 help-ma-entry-topic =   .help/ma/entry             間 odasına nasıl girilir
 
 # ── Help text — ma-space entry ────────────────────────────────────────────
@@ -443,11 +443,11 @@ help-header-zscheme-topic = ── zscheme ────────────�
 help-zscheme-intro = zscheme, operator komutlarına gömülü Scheme ifadelerini değerlendirir ve gönderilmeden önce sonucu satıra ekler.
 help-zscheme-inline =   > say 7 + 5 = (+ 7 5)    satır içi örnek; "say 7 + 5 = 12" gönderir
 help-zscheme-define =   (define x 12)             tanımlar mevcut oturum açma süresince kalır
-help-zscheme-doc = Belgeler: https://github.com/bahner/rust-ma-zscheme
+help-zscheme-doc = Belgeler: https://github.com/ma-dojo/rust-ma-zscheme
 
 
 help-aliases-qr =   .my.aliases.<name>!qr         open camera QR input and set alias/value
 
 passphrase-placeholder = This password is your only defense against the Dark Arts!
 error-passphrase-too-short = passphrase must be at least 20 characters
-profile-empty-z-warning = Uyarı: .z boş — profiliniz bir zscheme kaynağı olmadan çalışamaz. Bakın https://github.com/bahner/zscheme
+profile-empty-z-warning = Uyarı: .z boş — profiliniz bir zscheme kaynağı olmadan çalışamaz. Bakın https://github.com/ma-dojo/zscheme

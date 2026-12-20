@@ -258,7 +258,7 @@ help-ma-intro = 間-herbergið er rýmið á milli 間-auðkenna. ma sér til þ
 help-ma-command =   .ma: did:ma:… / .ma   veldu eða birtu gegnum traustan 間-runtime
 help-ma-publish =   .my.identity!publish @ma     birta DID-skjalið þitt svo aðrir geti fundið lykla þína og endpoint
 help-ma-security = Skýrasta traustmörkin eru þitt eigið 間-runtime með þínu eigin IPFS Desktop/Kubo. Fjarlægur publisher getur verið gagnlegur, en þá reiðirðu þig á þjónustu einhvers annars.
-help-ma-links = IPFS Desktop: https://docs.ipfs.tech/install/ipfs-desktop/  間 runtime: https://github.com/bahner/ma-runtime
+help-ma-links = IPFS Desktop: https://docs.ipfs.tech/install/ipfs-desktop/  間 runtime: https://github.com/ma-dojo/rust-ma-runtime
 help-ma-entry-topic =   .help/ma/entry             hvernig á að ganga inn í 間-herbergið
 
 # ── Help text — ma-space entry ────────────────────────────────────────────
@@ -437,11 +437,11 @@ help-header-zscheme-topic = ── zscheme ────────────�
 help-zscheme-intro = zscheme metur Scheme-segðir sem eru felldar inn í operator-skipanir og setur niðurstöðuna inn í línuna áður en hún er send.
 help-zscheme-inline =   > say 7 + 5 = (+ 7 5)    innfellt dæmi; sendir "say 7 + 5 = 12"
 help-zscheme-define =   (define x 12)             skilgreiningar haldast í núverandi innskráningarlotu
-help-zscheme-doc = Skjölun: https://github.com/bahner/rust-ma-zscheme
+help-zscheme-doc = Skjölun: https://github.com/ma-dojo/rust-ma-zscheme
 
 
 help-aliases-qr =   .my.aliases.<name>!qr         open camera QR input and set alias/value
 
 passphrase-placeholder = This password is your only defense against the Dark Arts!
 error-passphrase-too-short = passphrase must be at least 20 characters
-profile-empty-z-warning = Viðvörun: .z er tómt — prófíllinn þinn getur ekki virkað án zscheme-heimildar. Sjá https://github.com/bahner/zscheme
+profile-empty-z-warning = Viðvörun: .z er tómt — prófíllinn þinn getur ekki virkað án zscheme-heimildar. Sjá https://github.com/ma-dojo/zscheme

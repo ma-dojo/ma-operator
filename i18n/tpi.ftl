@@ -255,7 +255,7 @@ help-ma-intro = Di 間 rum em spes namel long ol 間 identity. ma i mekim ol dis
 help-ma-command =   .ma: did:ma:… / .ma   pikim o publisim tru yu trusted 間 runtime
 help-ma-publish =   .my.identity!publish @ma     publish DID document bilong yu bai ol narapela inap resolve keys na endpoint bilong yu
 help-ma-security = Klir trust boundary em own 間 runtime bilong yu wantaim own IPFS Desktop/Kubo bilong yu. Remote publisher inap help, tasol bihain yu depend long service bilong narapela.
-help-ma-links = IPFS Desktop: https://docs.ipfs.tech/install/ipfs-desktop/  間 runtime: https://github.com/bahner/ma-runtime
+help-ma-links = IPFS Desktop: https://docs.ipfs.tech/install/ipfs-desktop/  間 runtime: https://github.com/ma-dojo/rust-ma-runtime
 help-ma-entry-topic =   .help/ma/entry             olsem wanem long go insait long 間 rum
 
 # ── Help text — ma-space entry ────────────────────────────────────────────
@@ -430,11 +430,11 @@ help-header-zscheme-topic = ── zscheme ────────────�
 help-zscheme-intro = zscheme i skelim Scheme tok i stap insait long operator koman, na putim bek risal long lain bipo em i salim.
 help-zscheme-inline =   > say 7 + 5 = (+ 7 5)    eksampel insait long lain; salim "say 7 + 5 = 12"
 help-zscheme-define =   (define x 12)             ol definition i stap yet long dispela login session
-help-zscheme-doc = Dokumen: https://github.com/bahner/rust-ma-zscheme
+help-zscheme-doc = Dokumen: https://github.com/ma-dojo/rust-ma-zscheme
 
 
 help-aliases-qr =   .my.aliases.<name>!qr         open camera QR input and set alias/value
 
 passphrase-placeholder = This password is your only defense against the Dark Arts!
 error-passphrase-too-short = passphrase must be at least 20 characters
-profile-empty-z-warning = Wanning: .z i no gat samting — profail bilong yu i no inap wok wantaim zscheme source. Lukim https://github.com/bahner/zscheme
+profile-empty-z-warning = Wanning: .z i no gat samting — profail bilong yu i no inap wok wantaim zscheme source. Lukim https://github.com/ma-dojo/zscheme

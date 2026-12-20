@@ -5,7 +5,7 @@ edition = "2021"
 rust-version = "1.95"
 description = "operator – MA Actor identity and messaging workstation"
 license = "AGPL-3.0-only"
-repository = "https://github.com/bahner/ma-operator"
+repository = "https://github.com/ma-dojo/ma-operator"
 
 [profile.release]
 opt-level = "z"

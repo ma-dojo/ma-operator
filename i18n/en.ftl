@@ -242,7 +242,7 @@ help-ma-intro = The 間 room is the space between 間 identities. 間 lets those
 help-ma-command =   .ma: did:ma:… / .ma   select or publish via your trusted runtime
 help-ma-publish =   .ma                           publish your profile and DID document through the selected runtime
 help-ma-security = Your trusted runtime receives your IPNS private key for identity publishing. Its DID is stored as ma.ma in your DID document.
-help-ma-links = IPFS Desktop: https://docs.ipfs.tech/install/ipfs-desktop/  間 runtime: https://github.com/bahner/ma-runtime
+help-ma-links = IPFS Desktop: https://docs.ipfs.tech/install/ipfs-desktop/  間 runtime: https://github.com/ma-dojo/rust-ma-runtime
 help-ma-entry-topic =   .help/ma/entry             how to enter the 間 room
 
 # ── Help text — ma-space entry ────────────────────────────────────────────
@@ -310,7 +310,7 @@ help-z-choice =   .z.* / .my.*               use .z.* for public Scheme and .my.
 help-zscheme-intro = zscheme evaluates Scheme expressions embedded in operator commands and splices the result into the line before it is sent.
 help-zscheme-inline =   > say 7 + 5 = (+ 7 5)    inline example; sends "say 7 + 5 = 12"
 help-zscheme-define =   (define x 12)             definitions persist for the current login session
-help-zscheme-doc = Docs: https://github.com/bahner/rust-ma-zscheme
+help-zscheme-doc = Docs: https://github.com/ma-dojo/rust-ma-zscheme
 
 # ── Help text — URL parameters ──────────────────────────────────────────────
 help-header-url = ── URL parameters ─────────────────────────────────────────────────────────
@@ -450,4 +450,4 @@ scheme-not-a-cid = Not a valid CID: { $value }
 
 help-aliases-qr =   .my.aliases.<name>!qr         open camera QR input and set alias/value
 error-passphrase-too-short = passphrase must be at least 20 characters
-profile-empty-z-warning = Warning: .z is empty — your profile cannot work without a zscheme source. See https://github.com/bahner/zscheme
+profile-empty-z-warning = Warning: .z is empty — your profile cannot work without a zscheme source. See https://github.com/ma-dojo/zscheme

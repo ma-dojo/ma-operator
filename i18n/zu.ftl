@@ -265,7 +265,7 @@ help-ma-intro = Igumbi le-間 liyisikhala phakathi kobunikazi be-間. ma yenza l
 help-ma-command =   .ma: did:ma:… / .ma   khetha noma ushicilele nge-間 runtime yakho oyithembayo
 help-ma-publish =   .my.identity!publish @ma     shicilela idokhumenti yakho ye-DID ukuze abanye bathole okhiye bakho ne-endpoint yakho
 help-ma-security = Umngcele wokuthembana ocace kakhulu yi-間 runtime yakho kanye ne-IPFS Desktop/Kubo yakho. Publisher ekude ingasiza, kodwa lapho uncika enkonzweni yomunye umuntu.
-help-ma-links = IPFS Desktop: https://docs.ipfs.tech/install/ipfs-desktop/  間 runtime: https://github.com/bahner/ma-runtime
+help-ma-links = IPFS Desktop: https://docs.ipfs.tech/install/ipfs-desktop/  間 runtime: https://github.com/ma-dojo/rust-ma-runtime
 help-ma-entry-topic =   .help/ma/entry             indlela yokungena egumbini le-間
 
 # ── Help text — ma-space entry ────────────────────────────────────────────
@@ -444,11 +444,11 @@ help-header-zscheme-topic = ── zscheme ────────────�
 help-zscheme-intro = zscheme ihlola izisho ze-Scheme ezifakwe emiyalweni ye-operator bese ifaka umphumela emgqeni ngaphambi kokuthumela.
 help-zscheme-inline =   > say 7 + 5 = (+ 7 5)    isibonelo emgqeni; ithumela "say 7 + 5 = 12"
 help-zscheme-define =   (define x 12)             izincazelo zihlala ngesikhathi seseshini yokungena yamanje
-help-zscheme-doc = Amadokhumenti: https://github.com/bahner/rust-ma-zscheme
+help-zscheme-doc = Amadokhumenti: https://github.com/ma-dojo/rust-ma-zscheme
 
 
 help-aliases-qr =   .my.aliases.<name>!qr         open camera QR input and set alias/value
 
 passphrase-placeholder = This password is your only defense against the Dark Arts!
 error-passphrase-too-short = passphrase must be at least 20 characters
-profile-empty-z-warning = Isexwayiso: .z akukho lutho — iphrofayili yakho ngeke isebenze ngaphandle komthombo we-zscheme. Bona https://github.com/bahner/zscheme
+profile-empty-z-warning = Isexwayiso: .z akukho lutho — iphrofayili yakho ngeke isebenze ngaphandle komthombo we-zscheme. Bona https://github.com/ma-dojo/zscheme

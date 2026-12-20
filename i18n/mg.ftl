@@ -265,7 +265,7 @@ help-ma-intro = Ny efitra 間 dia habaka eo anelanelan’ny maha-izy 間. ma no 
 help-ma-command =   .ma: did:ma:… / .ma   safidio na avoaka amin'ny alalan'ny 間 runtime hatokisanao
 help-ma-publish =   .my.identity!publish @ma     avoahy ny antontan-taratasy DID-nao mba hahitan’ny hafa ny fanalahidy sy endpoint-nao
 help-ma-security = Ny sisin’ny fitokisana mazava indrindra dia ny 間 runtime anao manokana miaraka amin’ny IPFS Desktop/Kubo anao. Mety hanampy ny publisher lavitra, saingy miankina amin’ny serivisin’olon-kafa ianao amin’izay.
-help-ma-links = IPFS Desktop: https://docs.ipfs.tech/install/ipfs-desktop/  間 runtime: https://github.com/bahner/ma-runtime
+help-ma-links = IPFS Desktop: https://docs.ipfs.tech/install/ipfs-desktop/  間 runtime: https://github.com/ma-dojo/rust-ma-runtime
 help-ma-entry-topic =   .help/ma/entry             fomba hidirana ao amin’ny efitra 間
 
 # ── Help text — ma-space entry ────────────────────────────────────────────
@@ -444,11 +444,11 @@ help-header-zscheme-topic = ── zscheme ────────────�
 help-zscheme-intro = zscheme manombana fanehoana Scheme tafiditra ao amin’ny baikon’i operator ary mampiditra ny valiny ao amin’ilay andalana alohan’ny handefasana azy.
 help-zscheme-inline =   > say 7 + 5 = (+ 7 5)    ohatra anaty andalana; mandefa "say 7 + 5 = 12"
 help-zscheme-define =   (define x 12)             mitoetra mandritra ny fidirana ankehitriny ny famaritana
-help-zscheme-doc = Tahiry: https://github.com/bahner/rust-ma-zscheme
+help-zscheme-doc = Tahiry: https://github.com/ma-dojo/rust-ma-zscheme
 
 
 help-aliases-qr =   .my.aliases.<name>!qr         open camera QR input and set alias/value
 
 passphrase-placeholder = This password is your only defense against the Dark Arts!
 error-passphrase-too-short = passphrase must be at least 20 characters
-profile-empty-z-warning = Fampitandremana: .z dia banga — tsy afaka miasa ny profilanao raha tsy misy loharano zscheme. Jereo https://github.com/bahner/zscheme
+profile-empty-z-warning = Fampitandremana: .z dia banga — tsy afaka miasa ny profilanao raha tsy misy loharano zscheme. Jereo https://github.com/ma-dojo/zscheme

@@ -258,7 +258,7 @@ help-ma-intro = Soba 間 prostor je između 間 identiteta. ma omogućuje tim id
 help-ma-command =   .ma: did:ma:… / .ma   odaberi ili objavi putem svog pouzdanog 間 runtimea
 help-ma-publish =   .my.identity!publish @ma     objavi svoj DID dokument kako bi drugi mogli razriješiti tvoje ključeve i endpoint
 help-ma-security = Najjasnija granica povjerenja je tvoj vlastiti 間 runtime s vlastitim IPFS Desktop/Kubo. Udaljeni publisher može biti koristan, ali tada se oslanjaš na tuđu uslugu.
-help-ma-links = IPFS Desktop: https://docs.ipfs.tech/install/ipfs-desktop/  間 runtime: https://github.com/bahner/ma-runtime
+help-ma-links = IPFS Desktop: https://docs.ipfs.tech/install/ipfs-desktop/  間 runtime: https://github.com/ma-dojo/rust-ma-runtime
 help-ma-entry-topic =   .help/ma/entry             kako ući u sobu 間
 
 # ── Help text — ma-space entry ────────────────────────────────────────────
@@ -437,11 +437,11 @@ help-header-zscheme-topic = ── zscheme ────────────�
 help-zscheme-intro = zscheme vrednuje Scheme izraze ugrađene u operator naredbe i umeće rezultat u redak prije slanja.
 help-zscheme-inline =   > say 7 + 5 = (+ 7 5)    umetnuti primjer; šalje "say 7 + 5 = 12"
 help-zscheme-define =   (define x 12)             definicije ostaju tijekom trenutne prijavne sesije
-help-zscheme-doc = Dokumentacija: https://github.com/bahner/rust-ma-zscheme
+help-zscheme-doc = Dokumentacija: https://github.com/ma-dojo/rust-ma-zscheme
 
 
 help-aliases-qr =   .my.aliases.<name>!qr         open camera QR input and set alias/value
 
 passphrase-placeholder = This password is your only defense against the Dark Arts!
 error-passphrase-too-short = passphrase must be at least 20 characters
-profile-empty-z-warning = Upozorenje: .z je prazan — vaš profil ne može raditi bez zscheme izvora. Pogledajte https://github.com/bahner/zscheme
+profile-empty-z-warning = Upozorenje: .z je prazan — vaš profil ne može raditi bez zscheme izvora. Pogledajte https://github.com/ma-dojo/zscheme

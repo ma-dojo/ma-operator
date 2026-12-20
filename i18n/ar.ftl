@@ -265,7 +265,7 @@ help-ma-intro = غرفة 間 هي المساحة بين هويات 間. يتيح
 help-ma-command =   .ma: did:ma:… / .ma   اختر وقت تشغيل موثوقًا أو انشر عبره
 help-ma-publish =   .my.identity!publish @ma     انشر مستند DID الخاص بك كي يتمكن الآخرون من حل مفاتيحك ونقطة النهاية
 help-ma-security = أوضح حد للثقة هو وقت تشغيل 間 الخاص بك مع IPFS Desktop/Kubo الخاص بك. قد يكون ناشر بعيد مفيدًا، لكنك عندها تعتمد على خدمة شخص آخر.
-help-ma-links = IPFS Desktop: https://docs.ipfs.tech/install/ipfs-desktop/  間 runtime: https://github.com/bahner/ma-runtime
+help-ma-links = IPFS Desktop: https://docs.ipfs.tech/install/ipfs-desktop/  間 runtime: https://github.com/ma-dojo/rust-ma-runtime
 help-ma-entry-topic =   .help/ma/entry             كيفية الدخول إلى غرفة 間
 
 # ── Help text — ma-space entry ────────────────────────────────────────────
@@ -443,11 +443,11 @@ help-header-zscheme-topic = ── zscheme ────────────�
 help-zscheme-intro = يقيم zscheme تعابير Scheme المضمنة داخل أوامر operator ويدمج النتيجة في السطر قبل إرساله.
 help-zscheme-inline =   > say 7 + 5 = (+ 7 5)    مثال مضمن؛ يرسل "say 7 + 5 = 12"
 help-zscheme-define =   (define x 12)             تبقى التعريفات خلال جلسة تسجيل الدخول الحالية
-help-zscheme-doc = الوثائق: https://github.com/bahner/rust-ma-zscheme
+help-zscheme-doc = الوثائق: https://github.com/ma-dojo/rust-ma-zscheme
 
 
 help-aliases-qr =   .my.aliases.<name>!qr         open camera QR input and set alias/value
 
 passphrase-placeholder = This password is your only defense against the Dark Arts!
 error-passphrase-too-short = passphrase must be at least 20 characters
-profile-empty-z-warning = تحذير: .z فارغ — لا يمكن أن يعمل ملفك الشخصي بدون مصدر zscheme. انظر https://github.com/bahner/zscheme
+profile-empty-z-warning = تحذير: .z فارغ — لا يمكن أن يعمل ملفك الشخصي بدون مصدر zscheme. انظر https://github.com/ma-dojo/zscheme

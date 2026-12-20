@@ -265,7 +265,7 @@ help-ma-intro = Yàrá 間 ni ààyè tó wà láàrin àwọn ìdánimọ̀ 間
 help-ma-command =   .ma: did:ma:… / .ma   yan 間 runtime rẹ tí o gbẹ́kẹ̀lé tàbí tẹ̀jáde nípasẹ̀ rẹ̀
 help-ma-publish =   .my.identity!publish @ma     tẹ iwe DID rẹ jáde kí àwọn míì lè rí keys rẹ àti endpoint rẹ
 help-ma-security = Ààlà ìgbẹ́kẹ̀lé tó ṣe kedere jù ni 間 runtime tirẹ pẹ̀lú IPFS Desktop/Kubo tirẹ. Publisher tó jìn lè wúlò, ṣùgbọ́n nígbà yẹn o ń gbẹ́kẹ̀lé iṣẹ́ ẹlòmíì.
-help-ma-links = IPFS Desktop: https://docs.ipfs.tech/install/ipfs-desktop/  間 runtime: https://github.com/bahner/ma-runtime
+help-ma-links = IPFS Desktop: https://docs.ipfs.tech/install/ipfs-desktop/  間 runtime: https://github.com/ma-dojo/rust-ma-runtime
 help-ma-entry-topic =   .help/ma/entry             bí a ṣe ń wọ yàrá 間
 
 # ── Help text — ma-space entry ────────────────────────────────────────────
@@ -445,11 +445,11 @@ help-header-zscheme-topic = ── zscheme ────────────�
 help-zscheme-intro = zscheme ń ṣe ìṣirò àwọn ìfihàn Scheme tí a fi sínú àwọn àṣẹ operator, ó sì fi èsì náà sínú ila kí a tó rán an.
 help-zscheme-inline =   > say 7 + 5 = (+ 7 5)    àpẹẹrẹ inú ila; ó rán "say 7 + 5 = 12"
 help-zscheme-define =   (define x 12)             àwọn ìtumọ̀ máa ń dúró fún ìgbà ìwọlé lọwọlọwọ
-help-zscheme-doc = Ìwé ìtọ́nisọ́nà: https://github.com/bahner/rust-ma-zscheme
+help-zscheme-doc = Ìwé ìtọ́nisọ́nà: https://github.com/ma-dojo/rust-ma-zscheme
 
 
 help-aliases-qr =   .my.aliases.<name>!qr         open camera QR input and set alias/value
 
 passphrase-placeholder = This password is your only defense against the Dark Arts!
 error-passphrase-too-short = passphrase must be at least 20 characters
-profile-empty-z-warning = Ìkìlọ̀: .z kò ní nǹkan — profáìlì rẹ kò lè ṣiṣẹ́ láìsí orísun zscheme. Wo https://github.com/bahner/zscheme
+profile-empty-z-warning = Ìkìlọ̀: .z kò ní nǹkan — profáìlì rẹ kò lè ṣiṣẹ́ láìsí orísun zscheme. Wo https://github.com/ma-dojo/zscheme

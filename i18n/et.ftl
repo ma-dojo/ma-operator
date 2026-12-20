@@ -258,7 +258,7 @@ help-ma-intro = 間-tuba on ruum 間-identiteetide vahel. ma aitab neil identite
 help-ma-command =   .ma: did:ma:… / .ma   vali või avalda oma usaldusväärse 間 runtime-i kaudu
 help-ma-publish =   .my.identity!publish @ma     avalda oma DID-dokument, et teised leiaksid sinu võtmed ja endpoint-i
 help-ma-security = Kõige selgem usalduspiir on sinu enda 間 runtime koos sinu enda IPFS Desktop/Kubo-ga. Kaug-publisher võib olla kasulik, kuid siis sõltud kellegi teise teenusest.
-help-ma-links = IPFS Desktop: https://docs.ipfs.tech/install/ipfs-desktop/  間 runtime: https://github.com/bahner/ma-runtime
+help-ma-links = IPFS Desktop: https://docs.ipfs.tech/install/ipfs-desktop/  間 runtime: https://github.com/ma-dojo/rust-ma-runtime
 help-ma-entry-topic =   .help/ma/entry             kuidas 間-tuppa siseneda
 
 # ── Help text — ma-space entry ────────────────────────────────────────────
@@ -437,11 +437,11 @@ help-header-zscheme-topic = ── zscheme ────────────�
 help-zscheme-intro = zscheme hindab operatori käskudesse põimitud Scheme-avaldisi ja lisab tulemuse reale enne saatmist.
 help-zscheme-inline =   > say 7 + 5 = (+ 7 5)    reasisesene näide; saadab "say 7 + 5 = 12"
 help-zscheme-define =   (define x 12)             definitsioonid püsivad praeguse sisselogimisseansi ajal
-help-zscheme-doc = Dokumentatsioon: https://github.com/bahner/rust-ma-zscheme
+help-zscheme-doc = Dokumentatsioon: https://github.com/ma-dojo/rust-ma-zscheme
 
 
 help-aliases-qr =   .my.aliases.<name>!qr         open camera QR input and set alias/value
 
 passphrase-placeholder = This password is your only defense against the Dark Arts!
 error-passphrase-too-short = passphrase must be at least 20 characters
-profile-empty-z-warning = Hoiatus: .z on tühi — sinu profiil ei saa töötada ilma zscheme-allikata. Vaata https://github.com/bahner/zscheme
+profile-empty-z-warning = Hoiatus: .z on tühi — sinu profiil ei saa töötada ilma zscheme-allikata. Vaata https://github.com/ma-dojo/zscheme

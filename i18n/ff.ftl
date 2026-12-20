@@ -265,7 +265,7 @@ help-ma-intro = Suudu 間 ko woni hakkunde innde-identiteede 間. ma walla ɗee 
 help-ma-command =   .ma: did:ma:… / .ma   suɓo walla yaltin e 間 runtime mo anndaaɗo
 help-ma-publish =   .my.identity!publish @ma     jaɓɓin DID document maa ngam woɗɓe mbaawa yiytude key maa e endpoint maa
 help-ma-security = Ɗo ɓuri laaɓde e koolnol ko 間 runtime maa tigi e IPFS Desktop/Kubo maa tigi. Remote publisher ena waawi wallude, kono ɗuum noon ko huutorto-ɗaa sarwiis goɗɗo.
-help-ma-links = IPFS Desktop: https://docs.ipfs.tech/install/ipfs-desktop/  間 runtime: https://github.com/bahner/ma-runtime
+help-ma-links = IPFS Desktop: https://docs.ipfs.tech/install/ipfs-desktop/  間 runtime: https://github.com/ma-dojo/rust-ma-runtime
 help-ma-entry-topic =   .help/ma/entry             hol no naatirta e suudu 間
 
 # ── Help text — ma-space entry ────────────────────────────────────────────
@@ -444,11 +444,11 @@ help-header-zscheme-topic = ── zscheme ────────────�
 help-zscheme-intro = zscheme ƴeewtata konngol Scheme gonngol e nder jamirooje operator, so ɓeyda njaltudi ndi e gorol hade ko neldaa.
 help-zscheme-inline =   > say 7 + 5 = (+ 7 5)    yeru e nder gorol; nelda "say 7 + 5 = 12"
 help-zscheme-define =   (define x 12)             cifagol ina heddii e oo naatgol jooni
-help-zscheme-doc = Ɗereeji: https://github.com/bahner/rust-ma-zscheme
+help-zscheme-doc = Ɗereeji: https://github.com/ma-dojo/rust-ma-zscheme
 
 
 help-aliases-qr =   .my.aliases.<name>!qr         open camera QR input and set alias/value
 
 passphrase-placeholder = This password is your only defense against the Dark Arts!
 error-passphrase-too-short = passphrase must be at least 20 characters
-profile-empty-z-warning = Tinndinoore: .z alaa e nder — porofela maa waawaa gollaade tawa alaa zscheme. Ndaar https://github.com/bahner/zscheme
+profile-empty-z-warning = Tinndinoore: .z alaa e nder — porofela maa waawaa gollaade tawa alaa zscheme. Ndaar https://github.com/ma-dojo/zscheme

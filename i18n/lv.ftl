@@ -258,7 +258,7 @@ help-ma-intro = 間 telpa ir telpa starp 間 identitātēm. ma ļauj šīm ident
 help-ma-command =   .ma: did:ma:… / .ma   izvēlies vai publicē caur savu uzticamo 間 runtime
 help-ma-publish =   .my.identity!publish @ma     publicē savu DID dokumentu, lai citi varētu atrast tavas atslēgas un endpoint
 help-ma-security = Skaidrākā uzticēšanās robeža ir tavs paša 間 runtime ar tavu paša IPFS Desktop/Kubo. Attāls publisher var būt noderīgs, bet tad tu paļaujies uz cita cilvēka pakalpojumu.
-help-ma-links = IPFS Desktop: https://docs.ipfs.tech/install/ipfs-desktop/  間 runtime: https://github.com/bahner/ma-runtime
+help-ma-links = IPFS Desktop: https://docs.ipfs.tech/install/ipfs-desktop/  間 runtime: https://github.com/ma-dojo/rust-ma-runtime
 help-ma-entry-topic =   .help/ma/entry             kā ieiet 間 telpā
 
 # ── Help text — ma-space entry ────────────────────────────────────────────
@@ -437,11 +437,11 @@ help-header-zscheme-topic = ── zscheme ────────────�
 help-zscheme-intro = zscheme izvērtē operator komandās iekļautas Scheme izteiksmes un pirms nosūtīšanas ievieto rezultātu rindā.
 help-zscheme-inline =   > say 7 + 5 = (+ 7 5)    iekļauts piemērs; nosūta "say 7 + 5 = 12"
 help-zscheme-define =   (define x 12)             definīcijas saglabājas pašreizējā pieteikšanās sesijā
-help-zscheme-doc = Dokumentācija: https://github.com/bahner/rust-ma-zscheme
+help-zscheme-doc = Dokumentācija: https://github.com/ma-dojo/rust-ma-zscheme
 
 
 help-aliases-qr =   .my.aliases.<name>!qr         open camera QR input and set alias/value
 
 passphrase-placeholder = This password is your only defense against the Dark Arts!
 error-passphrase-too-short = passphrase must be at least 20 characters
-profile-empty-z-warning = Brīdinājums: .z ir tukšs — jūsu profils nevar darboties bez zscheme avota. Skatiet https://github.com/bahner/zscheme
+profile-empty-z-warning = Brīdinājums: .z ir tukšs — jūsu profils nevar darboties bez zscheme avota. Skatiet https://github.com/ma-dojo/zscheme

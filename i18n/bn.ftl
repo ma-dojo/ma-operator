@@ -265,7 +265,7 @@ help-ma-intro = 間 ঘর হলো 間 পরিচয়গুলোর ম�
 help-ma-command =   .ma: did:ma:… / .ma   আপনার বিশ্বস্ত 間 runtime নির্বাচন করুন বা এর মাধ্যমে প্রকাশ করুন
 help-ma-publish =   .my.identity!publish @ma     তোমার DID নথি প্রকাশ করো, যাতে অন্যরা তোমার key ও endpoint খুঁজে পায়
 help-ma-security = সবচেয়ে পরিষ্কার trust boundary হলো নিজের 間 runtime, নিজের IPFS Desktop/Kubo সহ। দূরের publisher কাজে লাগতে পারে, কিন্তু তখন তুমি অন্য কারও সেবার ওপর নির্ভর করছ।
-help-ma-links = IPFS Desktop: https://docs.ipfs.tech/install/ipfs-desktop/  間 runtime: https://github.com/bahner/ma-runtime
+help-ma-links = IPFS Desktop: https://docs.ipfs.tech/install/ipfs-desktop/  間 runtime: https://github.com/ma-dojo/rust-ma-runtime
 help-ma-entry-topic =   .help/ma/entry             কীভাবে 間 ঘরে প্রবেশ করবে
 
 # ── Help text — ma-space entry ────────────────────────────────────────────
@@ -444,11 +444,11 @@ help-header-zscheme-topic = ── zscheme ────────────�
 help-zscheme-intro = zscheme operator কমান্ডের ভিতরে থাকা Scheme এক্সপ্রেশন মূল্যায়ন করে এবং পাঠানোর আগে ফলাফলটি লাইনে বসিয়ে দেয়।
 help-zscheme-inline =   > say 7 + 5 = (+ 7 5)    ইনলাইন উদাহরণ; "say 7 + 5 = 12" পাঠায়
 help-zscheme-define =   (define x 12)             বর্তমান লগইন সেশনে সংজ্ঞাগুলি থাকে
-help-zscheme-doc = নথি: https://github.com/bahner/rust-ma-zscheme
+help-zscheme-doc = নথি: https://github.com/ma-dojo/rust-ma-zscheme
 
 
 help-aliases-qr =   .my.aliases.<name>!qr         open camera QR input and set alias/value
 
 passphrase-placeholder = This password is your only defense against the Dark Arts!
 error-passphrase-too-short = passphrase must be at least 20 characters
-profile-empty-z-warning = সতর্কতা: .z খালি — zscheme উৎস ছাড়া আপনার প্রোফাইল কাজ করবে না। দেখুন https://github.com/bahner/zscheme
+profile-empty-z-warning = সতর্কতা: .z খালি — zscheme উৎস ছাড়া আপনার প্রোফাইল কাজ করবে না। দেখুন https://github.com/ma-dojo/zscheme

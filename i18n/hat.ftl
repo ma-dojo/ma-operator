@@ -255,7 +255,7 @@ help-ma-intro = Chanm 間 lan se espas ki genyen ant idantite 間 yo. ma fè ida
 help-ma-command =   .ma: did:ma:… / .ma   chwazi oswa pibliye atravè runtime 間 ou fyab ou
 help-ma-publish =   .my.identity!publish @ma     pibliye dokiman DID ou pou lòt moun ka rezoud kle ou yo ak endpoint ou
 help-ma-security = Limit konfyans ki pi klè a se pwòp runtime 間 ou ak pwòp IPFS Desktop/Kubo ou. Yon publisher aleka ka itil, men lè sa a ou depann de sèvis yon lòt moun.
-help-ma-links = IPFS Desktop: https://docs.ipfs.tech/install/ipfs-desktop/  間 runtime: https://github.com/bahner/ma-runtime
+help-ma-links = IPFS Desktop: https://docs.ipfs.tech/install/ipfs-desktop/  間 runtime: https://github.com/ma-dojo/rust-ma-runtime
 help-ma-entry-topic =   .help/ma/entry             kijan pou antre nan chanm 間 lan
 
 # ── Help text — ma-space entry ────────────────────────────────────────────
@@ -430,11 +430,11 @@ help-header-zscheme-topic = ── zscheme ────────────�
 help-zscheme-intro = zscheme evalye ekspresyon Scheme ki antre nan kòmand operator yo, epi li kole rezilta a nan liy lan anvan li voye l.
 help-zscheme-inline =   > say 7 + 5 = (+ 7 5)    egzanp anliy; li voye "say 7 + 5 = 12"
 help-zscheme-define =   (define x 12)             definisyon yo rete pou sesyon koneksyon aktyèl la
-help-zscheme-doc = Dokiman: https://github.com/bahner/rust-ma-zscheme
+help-zscheme-doc = Dokiman: https://github.com/ma-dojo/rust-ma-zscheme
 
 
 help-aliases-qr =   .my.aliases.<name>!qr         open camera QR input and set alias/value
 
 passphrase-placeholder = This password is your only defense against the Dark Arts!
 error-passphrase-too-short = passphrase must be at least 20 characters
-profile-empty-z-warning = Avètisman: .z vid — pwofil ou pa ka fonksyone san yon sous zscheme. Gade https://github.com/bahner/zscheme
+profile-empty-z-warning = Avètisman: .z vid — pwofil ou pa ka fonksyone san yon sous zscheme. Gade https://github.com/ma-dojo/zscheme

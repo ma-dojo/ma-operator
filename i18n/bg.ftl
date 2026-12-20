@@ -258,7 +258,7 @@ help-ma-intro = Стаята 間 е пространството между 間 
 help-ma-command =   .ma: did:ma:… / .ma   избери или публикувай чрез своя доверен 間 runtime
 help-ma-publish =   .my.identity!publish @ma     публикувай своя DID документ, за да могат другите да открият ключовете и endpoint-а ти
 help-ma-security = Най-ясната граница на доверие е твоят собствен 間 runtime със собствен IPFS Desktop/Kubo. Отдалечен publisher може да е полезен, но тогава разчиташ на чужда услуга.
-help-ma-links = IPFS Desktop: https://docs.ipfs.tech/install/ipfs-desktop/  間 runtime: https://github.com/bahner/ma-runtime
+help-ma-links = IPFS Desktop: https://docs.ipfs.tech/install/ipfs-desktop/  間 runtime: https://github.com/ma-dojo/rust-ma-runtime
 help-ma-entry-topic =   .help/ma/entry             как да влезеш в стаята 間
 
 # ── Help text — ma-space entry ────────────────────────────────────────────
@@ -437,11 +437,11 @@ help-header-zscheme-topic = ── zscheme ────────────�
 help-zscheme-intro = zscheme оценява Scheme изрази, вградени в operator команди, и вмъква резултата в реда, преди той да бъде изпратен.
 help-zscheme-inline =   > say 7 + 5 = (+ 7 5)    вграден пример; изпраща "say 7 + 5 = 12"
 help-zscheme-define =   (define x 12)             дефинициите остават за текущата сесия
-help-zscheme-doc = Документация: https://github.com/bahner/rust-ma-zscheme
+help-zscheme-doc = Документация: https://github.com/ma-dojo/rust-ma-zscheme
 
 
 help-aliases-qr =   .my.aliases.<name>!qr         open camera QR input and set alias/value
 
 passphrase-placeholder = This password is your only defense against the Dark Arts!
 error-passphrase-too-short = passphrase must be at least 20 characters
-profile-empty-z-warning = Внимание: .z е празен — профилът ви не може да работи без zscheme източник. Вижте https://github.com/bahner/zscheme
+profile-empty-z-warning = Внимание: .z е празен — профилът ви не може да работи без zscheme източник. Вижте https://github.com/ma-dojo/zscheme

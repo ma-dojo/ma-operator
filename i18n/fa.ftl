@@ -251,7 +251,7 @@ help-ma-intro = اتاق 間 فضای میان هویت‌های 間 است. ma 
 help-ma-command =   .ma: did:ma:… / .ma   runtime 間 مورد اعتماد خود را انتخاب کن یا از طریق آن منتشر کن
 help-ma-publish =   .my.identity!publish @ma     سند DID خود را منتشر کن تا دیگران بتوانند کلیدها و نقطه پایانی شما را حل کنند
 help-ma-security = روشن‌ترین مرز اعتماد، runtime 間 خودتان همراه با IPFS Desktop/Kubo خودتان است. ناشر دوردست می‌تواند مفید باشد، اما در آن حالت به سرویس کس دیگری تکیه می‌کنید.
-help-ma-links = IPFS Desktop: https://docs.ipfs.tech/install/ipfs-desktop/  間 runtime: https://github.com/bahner/ma-runtime
+help-ma-links = IPFS Desktop: https://docs.ipfs.tech/install/ipfs-desktop/  間 runtime: https://github.com/ma-dojo/rust-ma-runtime
 help-ma-entry-topic =   .help/ma/entry             چگونگی ورود به اتاق 間
 
 # ── متن راهنما — ورود به ma-space ───────────────────────────────────────
@@ -313,7 +313,7 @@ help-i18n-list =   .my.i18n!list               فهرست کدهای زبان م
 help-zscheme-intro = zscheme عبارت‌های Scheme جاسازی‌شده در فرمان‌های operator را ارزیابی می‌کند و نتیجه را پیش از ارسال در خط جای‌گذاری می‌کند.
 help-zscheme-inline =   > say 7 + 5 = (+ 7 5)    نمونه درون‌خطی؛ "say 7 + 5 = 12" را می‌فرستد
 help-zscheme-define =   (define x 12)             تعریف‌ها برای نشست ورود فعلی باقی می‌مانند
-help-zscheme-doc = سندها: https://github.com/bahner/rust-ma-zscheme
+help-zscheme-doc = سندها: https://github.com/ma-dojo/rust-ma-zscheme
 
 # ── متن راهنما — پارامترهای URL ─────────────────────────────────────────
 help-header-url = ── پارامترهای URL ─────────────────────────────────────────────────────────
@@ -455,4 +455,4 @@ help-aliases-qr =   .my.aliases.<name>!qr         open camera QR input and set a
 
 passphrase-placeholder = This password is your only defense against the Dark Arts!
 error-passphrase-too-short = passphrase must be at least 20 characters
-profile-empty-z-warning = هشدار: .z خالی است — نمایه شما بدون منبع zscheme کار نمیکند. ببینید https://github.com/bahner/zscheme
+profile-empty-z-warning = هشدار: .z خالی است — نمایه شما بدون منبع zscheme کار نمیکند. ببینید https://github.com/ma-dojo/zscheme

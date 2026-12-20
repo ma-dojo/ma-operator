@@ -265,7 +265,7 @@ help-ma-intro = Phòng 間 là không gian giữa các danh tính 間. ma giúp 
 help-ma-command =   .ma: did:ma:… / .ma   chọn hoặc xuất bản qua 間 runtime tin cậy của bạn
 help-ma-publish =   .my.identity!publish @ma     công bố tài liệu DID của bạn để người khác phân giải khóa và endpoint của bạn
 help-ma-security = Ranh giới tin cậy rõ nhất là 間 runtime của chính bạn cùng IPFS Desktop/Kubo của chính bạn. Publisher từ xa có thể hữu ích, nhưng khi đó bạn dựa vào dịch vụ của người khác.
-help-ma-links = IPFS Desktop: https://docs.ipfs.tech/install/ipfs-desktop/  間 runtime: https://github.com/bahner/ma-runtime
+help-ma-links = IPFS Desktop: https://docs.ipfs.tech/install/ipfs-desktop/  間 runtime: https://github.com/ma-dojo/rust-ma-runtime
 help-ma-entry-topic =   .help/ma/entry             cách vào phòng 間
 
 # ── Help text — ma-space entry ────────────────────────────────────────────
@@ -444,11 +444,11 @@ help-header-zscheme-topic = ── zscheme ────────────�
 help-zscheme-intro = zscheme đánh giá các biểu thức Scheme được nhúng trong lệnh operator và chèn kết quả vào dòng trước khi gửi.
 help-zscheme-inline =   > say 7 + 5 = (+ 7 5)    ví dụ nội tuyến; gửi "say 7 + 5 = 12"
 help-zscheme-define =   (define x 12)             các định nghĩa tồn tại trong phiên đăng nhập hiện tại
-help-zscheme-doc = Tài liệu: https://github.com/bahner/rust-ma-zscheme
+help-zscheme-doc = Tài liệu: https://github.com/ma-dojo/rust-ma-zscheme
 
 
 help-aliases-qr =   .my.aliases.<name>!qr         open camera QR input and set alias/value
 
 passphrase-placeholder = This password is your only defense against the Dark Arts!
 error-passphrase-too-short = passphrase must be at least 20 characters
-profile-empty-z-warning = Cảnh báo: .z trống — hồ sơ của bạn không thể hoạt động nếu không có nguồn zscheme. Xem https://github.com/bahner/zscheme
+profile-empty-z-warning = Cảnh báo: .z trống — hồ sơ của bạn không thể hoạt động nếu không có nguồn zscheme. Xem https://github.com/ma-dojo/zscheme

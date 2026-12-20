@@ -209,7 +209,7 @@ You need access to two services:
 
 1. **`ma`** — a trusted 間 runtime daemon that handles publish requests on
    your behalf. It may run locally or elsewhere.
-   Source and releases: [github.com/bahner/ma-runtime](https://github.com/bahner/ma-runtime).
+   Source and releases: [github.com/ma-dojo/rust-ma-runtime](https://github.com/ma-dojo/rust-ma-runtime).
 
 ### ma-space
 
@@ -300,7 +300,7 @@ reference in the DID document.
 - Operator fetches the selected manifest and atomically replaces `.z.*` only after
    every entry is valid. The manifest must contain a non-empty `scheme` source.
 - An empty `.z` clears `.my.z` and prints a warning. A profile cannot work
-   without a zscheme source; see https://github.com/bahner/zscheme.
+   without a zscheme source; see https://github.com/ma-dojo/zscheme.
 - Before room entry, Operator queues `.z.scheme`'s lines once when that source
    exists.
 - There is no automatic `.z.avatar` execution and no special parser mode for

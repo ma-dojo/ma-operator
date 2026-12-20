@@ -255,7 +255,7 @@ help-ma-intro = Di 間 rum na di ples bitwin 間 identity dem. ma mek dem identi
 help-ma-command =   .ma: did:ma:… / .ma   pik ɔ publish tru yu trɔst 間 runtime
 help-ma-publish =   .my.identity!publish @ma     publish yu DID dɔkyumɛnt so ɔda pipul kin resolve yu keys ɛn endpoint
 help-ma-security = Di klia trust boundary na yu yon 間 runtime wit yu yon IPFS Desktop/Kubo. Rimot publisher fit ɛp, bɔt den yu de dipɛn pan ɔda pɔsin savis.
-help-ma-links = IPFS Desktop: https://docs.ipfs.tech/install/ipfs-desktop/  間 runtime: https://github.com/bahner/ma-runtime
+help-ma-links = IPFS Desktop: https://docs.ipfs.tech/install/ipfs-desktop/  間 runtime: https://github.com/ma-dojo/rust-ma-runtime
 help-ma-entry-topic =   .help/ma/entry             aw fo ɛnta di 間 rum
 
 # ── Help text — ma-space entry ────────────────────────────────────────────
@@ -430,11 +430,11 @@ help-header-zscheme-topic = ── zscheme ────────────�
 help-zscheme-intro = zscheme de evalyut Scheme ɛkspreshɔn we de insay operator kɔmand, ɛn i de put di rizɔlt insay di layn bifo i sɛn am.
 help-zscheme-inline =   > say 7 + 5 = (+ 7 5)    insay-layn ɛgzampul; i sɛn "say 7 + 5 = 12"
 help-zscheme-define =   (define x 12)             difinishɔn dem de stay fɔ dis login sɛshɔn
-help-zscheme-doc = Dɔkyumɛnt: https://github.com/bahner/rust-ma-zscheme
+help-zscheme-doc = Dɔkyumɛnt: https://github.com/ma-dojo/rust-ma-zscheme
 
 
 help-aliases-qr =   .my.aliases.<name>!qr         open camera QR input and set alias/value
 
 passphrase-placeholder = This password is your only defense against the Dark Arts!
 error-passphrase-too-short = passphrase must be at least 20 characters
-profile-empty-z-warning = Wɔnin: .z natin — yu profil nɔ go wok if nɔ de zscheme source. Luk https://github.com/bahner/zscheme
+profile-empty-z-warning = Wɔnin: .z natin — yu profil nɔ go wok if nɔ de zscheme source. Luk https://github.com/ma-dojo/zscheme

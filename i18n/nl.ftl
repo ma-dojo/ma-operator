@@ -258,7 +258,7 @@ help-ma-intro = De 間-kamer is de ruimte tussen 間-identiteiten. ma zorgt dat 
 help-ma-command =   .ma: did:ma:… / .ma   selecteer of publiceer via je vertrouwde 間-runtime
 help-ma-publish =   .my.identity!publish @ma     publiceer je DID-document zodat anderen je sleutels en endpoint kunnen vinden
 help-ma-security = De duidelijkste vertrouwensgrens is je eigen 間-runtime met je eigen IPFS Desktop/Kubo. Een externe publisher kan nuttig zijn, maar dan vertrouw je op de dienst van iemand anders.
-help-ma-links = IPFS Desktop: https://docs.ipfs.tech/install/ipfs-desktop/  間 runtime: https://github.com/bahner/ma-runtime
+help-ma-links = IPFS Desktop: https://docs.ipfs.tech/install/ipfs-desktop/  間 runtime: https://github.com/ma-dojo/rust-ma-runtime
 help-ma-entry-topic =   .help/ma/entry             hoe je de 間-kamer binnenkomt
 
 # ── Help text — ma-space entry ────────────────────────────────────────────
@@ -434,11 +434,11 @@ help-header-zscheme-topic = ── zscheme ────────────�
 help-zscheme-intro = zscheme evalueert Scheme-expressies die in operator-opdrachten zijn ingebed en voegt het resultaat vóór verzending in de regel in.
 help-zscheme-inline =   > say 7 + 5 = (+ 7 5)    inline voorbeeld; verzendt "say 7 + 5 = 12"
 help-zscheme-define =   (define x 12)             definities blijven bewaard voor de huidige inlogsessie
-help-zscheme-doc = Documentatie: https://github.com/bahner/rust-ma-zscheme
+help-zscheme-doc = Documentatie: https://github.com/ma-dojo/rust-ma-zscheme
 
 
 help-aliases-qr =   .my.aliases.<name>!qr         open camera QR input and set alias/value
 
 passphrase-placeholder = This password is your only defense against the Dark Arts!
 error-passphrase-too-short = passphrase must be at least 20 characters
-profile-empty-z-warning = Waarschuwing: .z is leeg — je profiel kan niet werken zonder een zscheme-bron. Zie https://github.com/bahner/zscheme
+profile-empty-z-warning = Waarschuwing: .z is leeg — je profiel kan niet werken zonder een zscheme-bron. Zie https://github.com/ma-dojo/zscheme

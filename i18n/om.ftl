@@ -265,7 +265,7 @@ help-ma-intro = Kutaan 間 iddoo eenyummaa 間 gidduu jiru dha. ma eenyummaa kan
 help-ma-command =   .ma: did:ma:… / .ma   間 runtime amanama kee filadhu ykn isaan maxxansi
 help-ma-publish =   .my.identity!publish @ma     galmee DID kee maxxansi, namoonni biroon furtuu fi endpoint kee akka argatan
 help-ma-security = Daangaan amantaa ifa ta’e 間 runtime kee mataa keetii fi IPFS Desktop/Kubo kee mataa keetii dha. Publisher fagoo ni fayyada ta’a, garuu yeroo sana tajaajila nama biraa irratti hirkata.
-help-ma-links = IPFS Desktop: https://docs.ipfs.tech/install/ipfs-desktop/  間 runtime: https://github.com/bahner/ma-runtime
+help-ma-links = IPFS Desktop: https://docs.ipfs.tech/install/ipfs-desktop/  間 runtime: https://github.com/ma-dojo/rust-ma-runtime
 help-ma-entry-topic =   .help/ma/entry             akkamitti kutaa 間 seenuu akka danda’amu
 
 # ── Help text — ma-space entry ────────────────────────────────────────────
@@ -444,11 +444,11 @@ help-header-zscheme-topic = ── zscheme ────────────�
 help-zscheme-intro = zscheme ibsa Scheme ajajoota operator keessatti galfaman ni madaala, bu’aa isaas erguu dura sarara keessa ni galcha.
 help-zscheme-inline =   > say 7 + 5 = (+ 7 5)    fakkeenya sarara keessaa; "say 7 + 5 = 12" erga
 help-zscheme-define =   (define x 12)             hiikawwan yeroo seensa ammaa keessa ni turu
-help-zscheme-doc = Galmee: https://github.com/bahner/rust-ma-zscheme
+help-zscheme-doc = Galmee: https://github.com/ma-dojo/rust-ma-zscheme
 
 
 help-aliases-qr =   .my.aliases.<name>!qr         open camera QR input and set alias/value
 
 passphrase-placeholder = This password is your only defense against the Dark Arts!
 error-passphrase-too-short = passphrase must be at least 20 characters
-profile-empty-z-warning = Akeekkachiisa: .z duwwaa dha — profaayilii kee maddaa zscheme malee hojjechuu hin danda'u. Ilaali https://github.com/bahner/zscheme
+profile-empty-z-warning = Akeekkachiisa: .z duwwaa dha — profaayilii kee maddaa zscheme malee hojjechuu hin danda'u. Ilaali https://github.com/ma-dojo/zscheme

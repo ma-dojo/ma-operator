@@ -265,7 +265,7 @@ help-ma-intro = 間 గది అనేది 間 గుర్తింపుల
 help-ma-command =   .ma: did:ma:… / .ma   మీ విశ్వసనీయ 間 runtimeని ఎంచుకోండి లేదా దాని ద్వారా ప్రచురించండి
 help-ma-publish =   .my.identity!publish @ma     ఇతరులు నీ keys మరియు endpoint కనుగొనడానికి నీ DID పత్రాన్ని ప్రచురించు
 help-ma-security = స్పష్టమైన trust boundary అంటే నీ స్వంత IPFS Desktop/Kubo తో నీ స్వంత 間 runtime. దూర publisher ఉపయోగపడవచ్చు, కానీ అప్పుడు నీవు వేరెవరి సేవపై ఆధారపడుతున్నావు.
-help-ma-links = IPFS Desktop: https://docs.ipfs.tech/install/ipfs-desktop/  間 runtime: https://github.com/bahner/ma-runtime
+help-ma-links = IPFS Desktop: https://docs.ipfs.tech/install/ipfs-desktop/  間 runtime: https://github.com/ma-dojo/rust-ma-runtime
 help-ma-entry-topic =   .help/ma/entry             間 గదిలోకి ఎలా ప్రవేశించాలి
 
 # ── Help text — ma-space entry ────────────────────────────────────────────
@@ -444,11 +444,11 @@ help-header-zscheme-topic = ── zscheme ────────────�
 help-zscheme-intro = zscheme operator ఆదేశాల్లో చొప్పించిన Scheme వ్యక్తీకరణలను మూల్యాంకనం చేసి, పంపే ముందు ఫలితాన్ని అదే పంక్తిలో చేర్చుతుంది.
 help-zscheme-inline =   > say 7 + 5 = (+ 7 5)    ఇన్‌లైన్ ఉదాహరణ; "say 7 + 5 = 12" పంపుతుంది
 help-zscheme-define =   (define x 12)             నిర్వచనలు ప్రస్తుత లాగిన్ సెషన్‌లో కొనసాగుతాయి
-help-zscheme-doc = పత్రాలు: https://github.com/bahner/rust-ma-zscheme
+help-zscheme-doc = పత్రాలు: https://github.com/ma-dojo/rust-ma-zscheme
 
 
 help-aliases-qr =   .my.aliases.<name>!qr         open camera QR input and set alias/value
 
 passphrase-placeholder = This password is your only defense against the Dark Arts!
 error-passphrase-too-short = passphrase must be at least 20 characters
-profile-empty-z-warning = హెచ్చరిక: .z ఖాళీగా ఉంది — zscheme మూలం లేకుండా మీ ప్రొఫైల్ పనిచేయదు. చూడండి https://github.com/bahner/zscheme
+profile-empty-z-warning = హెచ్చరిక: .z ఖాళీగా ఉంది — zscheme మూలం లేకుండా మీ ప్రొఫైల్ పనిచేయదు. చూడండి https://github.com/ma-dojo/zscheme

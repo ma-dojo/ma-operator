@@ -265,7 +265,7 @@ help-ma-intro = 間 방은 間 정체성들 사이의 공간입니다. ma는 그
 help-ma-command =   .ma: did:ma:… / .ma   신뢰하는 間 runtime을 선택하거나 그것으로 게시하세요
 help-ma-publish =   .my.identity!publish @ma     다른 이들이 키와 endpoint를 확인할 수 있도록 DID 문서를 게시
 help-ma-security = 가장 분명한 신뢰 경계는 자신의 IPFS Desktop/Kubo와 함께 쓰는 자신의 間 runtime입니다. 원격 publisher가 유용할 수 있지만, 그때는 다른 사람의 서비스에 의존하게 됩니다.
-help-ma-links = IPFS Desktop: https://docs.ipfs.tech/install/ipfs-desktop/  間 runtime: https://github.com/bahner/ma-runtime
+help-ma-links = IPFS Desktop: https://docs.ipfs.tech/install/ipfs-desktop/  間 runtime: https://github.com/ma-dojo/rust-ma-runtime
 help-ma-entry-topic =   .help/ma/entry             間 방에 들어가는 방법
 
 # ── Help text — ma-space entry ────────────────────────────────────────────
@@ -443,11 +443,11 @@ help-header-zscheme-topic = ── zscheme ────────────�
 help-zscheme-intro = zscheme은 operator 명령에 포함된 Scheme 식을 평가하고, 보내기 전에 그 결과를 줄 안에 삽입합니다.
 help-zscheme-inline =   > say 7 + 5 = (+ 7 5)    인라인 예시; "say 7 + 5 = 12"를 보냅니다
 help-zscheme-define =   (define x 12)             정의는 현재 로그인 세션 동안 유지됩니다
-help-zscheme-doc = 문서: https://github.com/bahner/rust-ma-zscheme
+help-zscheme-doc = 문서: https://github.com/ma-dojo/rust-ma-zscheme
 
 
 help-aliases-qr =   .my.aliases.<name>!qr         open camera QR input and set alias/value
 
 passphrase-placeholder = This password is your only defense against the Dark Arts!
 error-passphrase-too-short = passphrase must be at least 20 characters
-profile-empty-z-warning = 경고: .z이 비어 있습니다 — zscheme 소스 없이는 프로필이 작동하지 않습니다. https://github.com/bahner/zscheme 참조
+profile-empty-z-warning = 경고: .z이 비어 있습니다 — zscheme 소스 없이는 프로필이 작동하지 않습니다. https://github.com/ma-dojo/zscheme 참조

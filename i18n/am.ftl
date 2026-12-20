@@ -265,7 +265,7 @@ help-ma-intro = የ間 ክፍል በ間 ማንነቶች መካከል ያለው �
 help-ma-command =   .ma: did:ma:… / .ma   የሚታመን 間 runtime ይምረጡ ወይም በእሱ ያትሙ
 help-ma-publish =   .my.identity!publish @ma     DID ሰነድህን አትም፣ ሌሎች ቁልፎችህን እና endpoint እንዲያገኙ
 help-ma-security = በጣም ግልጽ የመተማመን ድንበር የራስህ 間 runtime ከራስህ IPFS Desktop/Kubo ጋር ነው። የርቀት publisher ሊጠቅም ይችላል፣ ግን በዚያ ጊዜ በሌላ ሰው አገልግሎት ላይ ትመካለህ።
-help-ma-links = IPFS Desktop: https://docs.ipfs.tech/install/ipfs-desktop/  間 runtime: https://github.com/bahner/ma-runtime
+help-ma-links = IPFS Desktop: https://docs.ipfs.tech/install/ipfs-desktop/  間 runtime: https://github.com/ma-dojo/rust-ma-runtime
 help-ma-entry-topic =   .help/ma/entry             ወደ 間 ክፍል እንዴት መግባት እንደሚቻል
 
 # ── Help text — ma-space entry ────────────────────────────────────────────
@@ -444,11 +444,11 @@ help-header-zscheme-topic = ── zscheme ────────────�
 help-zscheme-intro = zscheme በoperator ትእዛዞች ውስጥ የተካተቱ የScheme መግለጫዎችን ይገምግማል፣ ከመላኩም በፊት ውጤቱን በመስመሩ ውስጥ ያስገባል።
 help-zscheme-inline =   > say 7 + 5 = (+ 7 5)    የመስመር ውስጥ ምሳሌ፤ "say 7 + 5 = 12" ይልካል
 help-zscheme-define =   (define x 12)             መግለጫዎች ለአሁኑ የመግቢያ ክፍለ ጊዜ ይቆያሉ
-help-zscheme-doc = ሰነድ: https://github.com/bahner/rust-ma-zscheme
+help-zscheme-doc = ሰነድ: https://github.com/ma-dojo/rust-ma-zscheme
 
 
 help-aliases-qr =   .my.aliases.<name>!qr         open camera QR input and set alias/value
 
 passphrase-placeholder = This password is your only defense against the Dark Arts!
 error-passphrase-too-short = passphrase must be at least 20 characters
-profile-empty-z-warning = ማስጠንቀቂያ፡ .z ባዶ ነው — መገለጫዎ ያለ zscheme ምንጭ ሊሠራ አይችልም። ይመልከቱ https://github.com/bahner/zscheme
+profile-empty-z-warning = ማስጠንቀቂያ፡ .z ባዶ ነው — መገለጫዎ ያለ zscheme ምንጭ ሊሠራ አይችልም። ይመልከቱ https://github.com/ma-dojo/zscheme

@@ -258,7 +258,7 @@ help-ma-intro = La stanza 間 è lo spazio tra identità 間. ma permette a ques
 help-ma-command =   .ma: did:ma:… / .ma   seleziona o pubblica tramite il tuo runtime 間 affidabile
 help-ma-publish =   .my.identity!publish @ma     pubblica il tuo documento DID perché altri possano risolvere le tue chiavi e il tuo endpoint
 help-ma-security = Il confine di fiducia più chiaro è il tuo runtime 間 con il tuo IPFS Desktop/Kubo. Un publisher remoto può essere utile, 間 in quel caso dipendi dal servizio di qualcun altro.
-help-ma-links = IPFS Desktop: https://docs.ipfs.tech/install/ipfs-desktop/  間 runtime: https://github.com/bahner/ma-runtime
+help-ma-links = IPFS Desktop: https://docs.ipfs.tech/install/ipfs-desktop/  間 runtime: https://github.com/ma-dojo/rust-ma-runtime
 help-ma-entry-topic =   .help/ma/entry             come entrare nella stanza 間
 
 # ── Help text — ma-space entry ────────────────────────────────────────────
@@ -434,11 +434,11 @@ help-header-zscheme-topic = ── zscheme ────────────�
 help-zscheme-intro = zscheme valuta le espressioni Scheme inserite nei comandi operator e innesta il risultato nella riga prima dell’invio.
 help-zscheme-inline =   > say 7 + 5 = (+ 7 5)    esempio inline; invia "say 7 + 5 = 12"
 help-zscheme-define =   (define x 12)             le definizioni persistono per la sessione di login corrente
-help-zscheme-doc = Documentazione: https://github.com/bahner/rust-ma-zscheme
+help-zscheme-doc = Documentazione: https://github.com/ma-dojo/rust-ma-zscheme
 
 
 help-aliases-qr =   .my.aliases.<name>!qr         open camera QR input and set alias/value
 
 passphrase-placeholder = This password is your only defense against the Dark Arts!
 error-passphrase-too-short = passphrase must be at least 20 characters
-profile-empty-z-warning = Avviso: .z è vuoto — il tuo profilo non può funzionare senza una fonte zscheme. Vedi https://github.com/bahner/zscheme
+profile-empty-z-warning = Avviso: .z è vuoto — il tuo profilo non può funzionare senza una fonte zscheme. Vedi https://github.com/ma-dojo/zscheme

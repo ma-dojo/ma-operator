@@ -258,7 +258,7 @@ help-ma-intro = Chumba cha 間 ni nafasi kati ya vitambulisho vya 間. ma huviwe
 help-ma-command =   .ma: did:ma:… / .ma   chagua au chapisha kupitia 間 runtime yako unayoiamini
 help-ma-publish =   .my.identity!publish @ma     chapisha hati yako ya DID ili wengine wapate funguo zako na endpoint yako
 help-ma-security = Mpaka wa uaminifu ulio wazi zaidi ni 間 runtime yako mwenyewe pamoja na IPFS Desktop/Kubo yako mwenyewe. Publisher wa mbali anaweza kusaidia, lakini hapo unategemea huduma ya mtu mwingine.
-help-ma-links = IPFS Desktop: https://docs.ipfs.tech/install/ipfs-desktop/  間 runtime: https://github.com/bahner/ma-runtime
+help-ma-links = IPFS Desktop: https://docs.ipfs.tech/install/ipfs-desktop/  間 runtime: https://github.com/ma-dojo/rust-ma-runtime
 help-ma-entry-topic =   .help/ma/entry             jinsi ya kuingia chumba cha 間
 
 # ── Help text — ma-space entry ────────────────────────────────────────────
@@ -437,11 +437,11 @@ help-header-zscheme-topic = ── zscheme ────────────�
 help-zscheme-intro = zscheme hutathmini semi za Scheme zilizowekwa ndani ya amri za operator na huingiza matokeo kwenye mstari kabla ya kutumwa.
 help-zscheme-inline =   > say 7 + 5 = (+ 7 5)    mfano ndani ya mstari; hutuma "say 7 + 5 = 12"
 help-zscheme-define =   (define x 12)             ufafanuzi hubaki kwa kipindi cha sasa cha kuingia
-help-zscheme-doc = Nyaraka: https://github.com/bahner/rust-ma-zscheme
+help-zscheme-doc = Nyaraka: https://github.com/ma-dojo/rust-ma-zscheme
 
 
 help-aliases-qr =   .my.aliases.<name>!qr         open camera QR input and set alias/value
 
 passphrase-placeholder = This password is your only defense against the Dark Arts!
 error-passphrase-too-short = passphrase must be at least 20 characters
-profile-empty-z-warning = Onyo: .z ni tupu — wasifu wako hauwezi kufanya kazi bila chanzo cha zscheme. Tazama https://github.com/bahner/zscheme
+profile-empty-z-warning = Onyo: .z ni tupu — wasifu wako hauwezi kufanya kazi bila chanzo cha zscheme. Tazama https://github.com/ma-dojo/zscheme

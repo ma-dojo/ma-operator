@@ -257,7 +257,7 @@ help-ma-intro = Di 間 room a di space between 間 identity dem. ma mek dem iden
 help-ma-command =   .ma: did:ma:… / .ma   pick or publish thru yuh trusted 間 runtime
 help-ma-publish =   .my.identity!publish @ma     publish yuh DID document so odda can resolve yuh key dem an endpoint
 help-ma-security = Di clearest trust boundary a yuh own 間 runtime wid yuh own IPFS Desktop/Kubo. A remote publisher can help, but den yuh lean pon somebody else service.
-help-ma-links = IPFS Desktop: https://docs.ipfs.tech/install/ipfs-desktop/  間 runtime: https://github.com/bahner/ma-runtime
+help-ma-links = IPFS Desktop: https://docs.ipfs.tech/install/ipfs-desktop/  間 runtime: https://github.com/ma-dojo/rust-ma-runtime
 help-ma-entry-topic =   .help/ma/entry             how fi enter di 間 room
 
 # ── Help text — ma-space entry ────────────────────────────────────────────
@@ -432,11 +432,11 @@ help-header-zscheme-topic = ── zscheme ────────────�
 help-zscheme-intro = zscheme sight up Scheme speech inside operator command, an sew di answer ina di line before it send.
 help-zscheme-inline =   > say 7 + 5 = (+ 7 5)    inna-line example; send "say 7 + 5 = 12"
 help-zscheme-define =   (define x 12)             definition dem stay fo dis login sitting
-help-zscheme-doc = Writings: https://github.com/bahner/rust-ma-zscheme
+help-zscheme-doc = Writings: https://github.com/ma-dojo/rust-ma-zscheme
 
 
 help-aliases-qr =   .my.aliases.<name>!qr         open camera QR input and set alias/value
 
 passphrase-placeholder = This password is your only defense against the Dark Arts!
 error-passphrase-too-short = passphrase must be at least 20 characters
-profile-empty-z-warning = Warnin: .z empty — yu profile cyan work widout a zscheme source. See https://github.com/bahner/zscheme
+profile-empty-z-warning = Warnin: .z empty — yu profile cyan work widout a zscheme source. See https://github.com/ma-dojo/zscheme

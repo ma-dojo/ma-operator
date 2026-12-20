@@ -265,7 +265,7 @@ help-ma-intro = ห้อง 間 คือพื้นที่ระหว่�
 help-ma-command =   .ma: did:ma:… / .ma   เลือกหรือเผยแพร่ผ่าน 間 runtime ที่คุณเชื่อถือ
 help-ma-publish =   .my.identity!publish @ma     เผยแพร่เอกสาร DID ของคุณ เพื่อให้ผู้อื่นค้นหากุญแจและ endpoint ของคุณได้
 help-ma-security = ขอบเขตความไว้วางใจที่ชัดที่สุดคือ 間 runtime ของคุณเองพร้อม IPFS Desktop/Kubo ของคุณเอง publisher ระยะไกลอาจมีประโยชน์ แต่คุณจะพึ่งพาบริการของคนอื่น
-help-ma-links = IPFS Desktop: https://docs.ipfs.tech/install/ipfs-desktop/  間 runtime: https://github.com/bahner/ma-runtime
+help-ma-links = IPFS Desktop: https://docs.ipfs.tech/install/ipfs-desktop/  間 runtime: https://github.com/ma-dojo/rust-ma-runtime
 help-ma-entry-topic =   .help/ma/entry             วิธีเข้าสู่ห้อง 間
 
 # ── Help text — ma-space entry ────────────────────────────────────────────
@@ -444,11 +444,11 @@ help-header-zscheme-topic = ── zscheme ────────────�
 help-zscheme-intro = zscheme ประเมินนิพจน์ Scheme ที่ฝังอยู่ในคำสั่ง operator แล้วแทรกผลลัพธ์กลับเข้าไปในบรรทัดก่อนส่ง
 help-zscheme-inline =   > say 7 + 5 = (+ 7 5)    ตัวอย่างแบบแทรกในบรรทัด; ส่ง "say 7 + 5 = 12"
 help-zscheme-define =   (define x 12)             คำนิยามจะคงอยู่ในเซสชันเข้าสู่ระบบปัจจุบัน
-help-zscheme-doc = เอกสาร: https://github.com/bahner/rust-ma-zscheme
+help-zscheme-doc = เอกสาร: https://github.com/ma-dojo/rust-ma-zscheme
 
 
 help-aliases-qr =   .my.aliases.<name>!qr         open camera QR input and set alias/value
 
 passphrase-placeholder = This password is your only defense against the Dark Arts!
 error-passphrase-too-short = passphrase must be at least 20 characters
-profile-empty-z-warning = คำเตือน: .z ว่าง — โปรไฟล์ของคุณไม่สามารถทำงานได้หากไม่มีแหล่ง zscheme ดู https://github.com/bahner/zscheme
+profile-empty-z-warning = คำเตือน: .z ว่าง — โปรไฟล์ของคุณไม่สามารถทำงานได้หากไม่มีแหล่ง zscheme ดู https://github.com/ma-dojo/zscheme

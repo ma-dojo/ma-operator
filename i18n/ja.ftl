@@ -258,7 +258,7 @@ help-ma-intro = 間の部屋は、間のアイデンティティ同士のあい�
 help-ma-command =   .ma: did:ma:… / .ma   信頼できる 間 runtime を選択するか、それを通じて公開する
 help-ma-publish =   .my.identity!publish @ma     DID ドキュメントを公開し、他の人が鍵と endpoint を解決できるようにする
 help-ma-security = もっとも明確な信頼境界は、自分の 間 runtime と自分の IPFS Desktop/Kubo です。リモート publisher は便利な場合もありますが、その場合は他人のサービスに依存します。
-help-ma-links = IPFS Desktop: https://docs.ipfs.tech/install/ipfs-desktop/  間 runtime: https://github.com/bahner/ma-runtime
+help-ma-links = IPFS Desktop: https://docs.ipfs.tech/install/ipfs-desktop/  間 runtime: https://github.com/ma-dojo/rust-ma-runtime
 help-ma-entry-topic =   .help/ma/entry             間の部屋への入り方
 
 # ── Help text — ma-space entry ────────────────────────────────────────────
@@ -436,11 +436,11 @@ help-header-zscheme-topic = ── zscheme ────────────�
 help-zscheme-intro = zscheme は operator コマンドに埋め込まれた Scheme 式を評価し、送信前に結果をその行へ差し込みます。
 help-zscheme-inline =   > say 7 + 5 = (+ 7 5)    インライン例。"say 7 + 5 = 12" を送信します
 help-zscheme-define =   (define x 12)             定義は現在のログインセッション中保持されます
-help-zscheme-doc = ドキュメント: https://github.com/bahner/rust-ma-zscheme
+help-zscheme-doc = ドキュメント: https://github.com/ma-dojo/rust-ma-zscheme
 
 
 help-aliases-qr =   .my.aliases.<name>!qr         open camera QR input and set alias/value
 
 passphrase-placeholder = This password is your only defense against the Dark Arts!
 error-passphrase-too-short = passphrase must be at least 20 characters
-profile-empty-z-warning = 警告: .z が空です — zscheme のソースがないとプロフィールは動作しません。https://github.com/bahner/zscheme を参照してください
+profile-empty-z-warning = 警告: .z が空です — zscheme のソースがないとプロフィールは動作しません。https://github.com/ma-dojo/zscheme を参照してください

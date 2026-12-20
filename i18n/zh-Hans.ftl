@@ -265,7 +265,7 @@ help-ma-intro = 間 房间是 間 身份之间的空间。ma 让这些身份能�
 help-ma-command =   .ma: did:ma:… / .ma   选择或通过受信任的 間 runtime 发布
 help-ma-publish =   .my.identity!publish @ma     发布你的 DID 文档，让其他人能解析你的密钥和 endpoint
 help-ma-security = 最清晰的信任边界，是你自己的 間 runtime 加上你自己的 IPFS Desktop/Kubo。远程 publisher 可能有用，但那意味着你依赖别人的服务。
-help-ma-links = IPFS Desktop: https://docs.ipfs.tech/install/ipfs-desktop/  間 runtime: https://github.com/bahner/ma-runtime
+help-ma-links = IPFS Desktop: https://docs.ipfs.tech/install/ipfs-desktop/  間 runtime: https://github.com/ma-dojo/rust-ma-runtime
 help-ma-entry-topic =   .help/ma/entry             如何进入 間 房间
 
 # ── Help text — ma-space entry ────────────────────────────────────────────
@@ -443,11 +443,11 @@ help-header-zscheme-topic = ── zscheme ────────────�
 help-zscheme-intro = zscheme 会求值嵌入在 operator 命令中的 Scheme 表达式，并在发送前把结果拼回这一行。
 help-zscheme-inline =   > say 7 + 5 = (+ 7 5)    内联示例；发送 "say 7 + 5 = 12"
 help-zscheme-define =   (define x 12)             定义会在当前登录会话中保留
-help-zscheme-doc = 文档: https://github.com/bahner/rust-ma-zscheme
+help-zscheme-doc = 文档: https://github.com/ma-dojo/rust-ma-zscheme
 
 
 help-aliases-qr =   .my.aliases.<name>!qr         open camera QR input and set alias/value
 
 passphrase-placeholder = This password is your only defense against the Dark Arts!
 error-passphrase-too-short = passphrase must be at least 20 characters
-profile-empty-z-warning = 警告：.z 为空 — 没有 zscheme 源，您的配置文件将无法工作。请参阅 https://github.com/bahner/zscheme
+profile-empty-z-warning = 警告：.z 为空 — 没有 zscheme 源，您的配置文件将无法工作。请参阅 https://github.com/ma-dojo/zscheme

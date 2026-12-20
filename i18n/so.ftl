@@ -265,7 +265,7 @@ help-ma-intro = Qolka 間 waa meesha u dhaxaysa aqoonsiyada 間. ma waxay aqoons
 help-ma-command =   .ma: did:ma:… / .ma   dooro ama ku daabac 間 runtime-kaaga la aamisan
 help-ma-publish =   .my.identity!publish @ma     daabac dukumentigaaga DID si kuwa kale u heli karaan furayaashaada iyo endpoint-kaaga
 help-ma-security = Xadka kalsoonida ugu cad waa 間 runtime-kaaga adiga kuu gaar ah oo wata IPFS Desktop/Kubo-kaaga. Publisher fog wuu faa’iido yeelan karaa, laakiin markaas waxaad ku tiirsan tahay adeeg qof kale.
-help-ma-links = IPFS Desktop: https://docs.ipfs.tech/install/ipfs-desktop/  間 runtime: https://github.com/bahner/ma-runtime
+help-ma-links = IPFS Desktop: https://docs.ipfs.tech/install/ipfs-desktop/  間 runtime: https://github.com/ma-dojo/rust-ma-runtime
 help-ma-entry-topic =   .help/ma/entry             sida loo galo qolka 間
 
 # ── Help text — ma-space entry ────────────────────────────────────────────
@@ -444,11 +444,11 @@ help-header-zscheme-topic = ── zscheme ────────────�
 help-zscheme-intro = zscheme wuxuu qiimeeyaa weedhaha Scheme ee ku dhex jira amarada operator, kadibna natiijada ayuu safka ku daraa ka hor dirista.
 help-zscheme-inline =   > say 7 + 5 = (+ 7 5)    tusaale safka ku jira; wuxuu diraa "say 7 + 5 = 12"
 help-zscheme-define =   (define x 12)             qeexitaannadu way sii jiraan inta lagu jiro fadhiga gelitaanka hadda
-help-zscheme-doc = Dukumenti: https://github.com/bahner/rust-ma-zscheme
+help-zscheme-doc = Dukumenti: https://github.com/ma-dojo/rust-ma-zscheme
 
 
 help-aliases-qr =   .my.aliases.<name>!qr         open camera QR input and set alias/value
 
 passphrase-placeholder = This password is your only defense against the Dark Arts!
 error-passphrase-too-short = passphrase must be at least 20 characters
-profile-empty-z-warning = Digniin: .z waa madhan yahay — astaantaada ma shaqeyn karto iyada oo aan lahayn isha zscheme. Eeg https://github.com/bahner/zscheme
+profile-empty-z-warning = Digniin: .z waa madhan yahay — astaantaada ma shaqeyn karto iyada oo aan lahayn isha zscheme. Eeg https://github.com/ma-dojo/zscheme

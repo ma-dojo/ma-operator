@@ -258,7 +258,7 @@ help-ma-intro = A 間 szoba a 間 identitások közötti tér. A ma segít ezekn
 help-ma-command =   .ma: did:ma:… / .ma   válassz vagy publikálj a megbízható 間 runtime-odon keresztül
 help-ma-publish =   .my.identity!publish @ma     publikáld a DID dokumentumodat, hogy mások feloldhassák a kulcsaidat és endpointodat
 help-ma-security = A legtisztább bizalmi határ a saját 間 runtime-od a saját IPFS Desktop/Kubo példányoddal. Egy távoli publisher hasznos lehet, de akkor valaki más szolgáltatására támaszkodsz.
-help-ma-links = IPFS Desktop: https://docs.ipfs.tech/install/ipfs-desktop/  間 runtime: https://github.com/bahner/ma-runtime
+help-ma-links = IPFS Desktop: https://docs.ipfs.tech/install/ipfs-desktop/  間 runtime: https://github.com/ma-dojo/rust-ma-runtime
 help-ma-entry-topic =   .help/ma/entry             hogyan lépj be a 間 szobába
 
 # ── Help text — ma-space entry ────────────────────────────────────────────
@@ -437,11 +437,11 @@ help-header-zscheme-topic = ── zscheme ────────────�
 help-zscheme-intro = A zscheme kiértékeli a operator parancsokba ágyazott Scheme-kifejezéseket, és elküldés előtt beilleszti az eredményt a sorba.
 help-zscheme-inline =   > say 7 + 5 = (+ 7 5)    soron belüli példa; ezt küldi: "say 7 + 5 = 12"
 help-zscheme-define =   (define x 12)             a definíciók megmaradnak az aktuális bejelentkezési munkamenetben
-help-zscheme-doc = Dokumentáció: https://github.com/bahner/rust-ma-zscheme
+help-zscheme-doc = Dokumentáció: https://github.com/ma-dojo/rust-ma-zscheme
 
 
 help-aliases-qr =   .my.aliases.<name>!qr         open camera QR input and set alias/value
 
 passphrase-placeholder = This password is your only defense against the Dark Arts!
 error-passphrase-too-short = passphrase must be at least 20 characters
-profile-empty-z-warning = Figyelmeztetés: a .z üres — a profilod nem tud működni zscheme-forrás nélkül. Lásd https://github.com/bahner/zscheme
+profile-empty-z-warning = Figyelmeztetés: a .z üres — a profilod nem tud működni zscheme-forrás nélkül. Lásd https://github.com/ma-dojo/zscheme

@@ -258,7 +258,7 @@ help-ma-intro = A sala 間 é o espaço entre identidades 間. ma permite que es
 help-ma-command =   .ma: did:ma:… / .ma   seleciona ou publica através do teu runtime 間 de confiança
 help-ma-publish =   .my.identity!publish @ma     publicar o teu documento DID para que outros resolvam as tuas chaves e endpoint
 help-ma-security = A fronteira de confiança mais clara é o teu próprio runtime 間 com o teu próprio IPFS Desktop/Kubo. Um publisher remoto pode ser útil, mas então dependes do serviço de outra pessoa.
-help-ma-links = IPFS Desktop: https://docs.ipfs.tech/install/ipfs-desktop/  間 runtime: https://github.com/bahner/ma-runtime
+help-ma-links = IPFS Desktop: https://docs.ipfs.tech/install/ipfs-desktop/  間 runtime: https://github.com/ma-dojo/rust-ma-runtime
 help-ma-entry-topic =   .help/ma/entry             como entrar na sala 間
 
 # ── Help text — ma-space entry ────────────────────────────────────────────
@@ -434,11 +434,11 @@ help-header-zscheme-topic = ── zscheme ────────────�
 help-zscheme-intro = zscheme avalia expressões Scheme embutidas em comandos operator e insere o resultado na linha antes de a enviar.
 help-zscheme-inline =   > say 7 + 5 = (+ 7 5)    exemplo embutido; envia "say 7 + 5 = 12"
 help-zscheme-define =   (define x 12)             as definições persistem durante a sessão de login atual
-help-zscheme-doc = Documentação: https://github.com/bahner/rust-ma-zscheme
+help-zscheme-doc = Documentação: https://github.com/ma-dojo/rust-ma-zscheme
 
 
 help-aliases-qr =   .my.aliases.<name>!qr         open camera QR input and set alias/value
 
 passphrase-placeholder = This password is your only defense against the Dark Arts!
 error-passphrase-too-short = passphrase must be at least 20 characters
-profile-empty-z-warning = Aviso: .z está vazio — o seu perfil não pode funcionar sem uma fonte zscheme. Ver https://github.com/bahner/zscheme
+profile-empty-z-warning = Aviso: .z está vazio — o seu perfil não pode funcionar sem uma fonte zscheme. Ver https://github.com/ma-dojo/zscheme

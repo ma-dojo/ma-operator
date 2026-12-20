@@ -258,7 +258,7 @@ help-ma-intro = Camera 間 este spațiul dintre identitățile 間. ma le permit
 help-ma-command =   .ma: did:ma:… / .ma   selectează sau publică prin runtime-ul 間 de încredere
 help-ma-publish =   .my.identity!publish @ma     publică documentul tău DID pentru ca alții să poată rezolva cheile și endpoint-ul tău
 help-ma-security = Cea mai clară limită de încredere este propriul tău runtime 間 cu propriul IPFS Desktop/Kubo. Un publisher la distanță poate fi util, dar atunci te bazezi pe serviciul altcuiva.
-help-ma-links = IPFS Desktop: https://docs.ipfs.tech/install/ipfs-desktop/  間 runtime: https://github.com/bahner/ma-runtime
+help-ma-links = IPFS Desktop: https://docs.ipfs.tech/install/ipfs-desktop/  間 runtime: https://github.com/ma-dojo/rust-ma-runtime
 help-ma-entry-topic =   .help/ma/entry             cum intri în camera 間
 
 # ── Help text — ma-space entry ────────────────────────────────────────────
@@ -435,11 +435,11 @@ help-header-zscheme-topic = ── zscheme ────────────�
 help-zscheme-intro = zscheme evaluează expresiile Scheme incluse în comenzile operator și inserează rezultatul în linie înainte de trimitere.
 help-zscheme-inline =   > say 7 + 5 = (+ 7 5)    exemplu inline; trimite "say 7 + 5 = 12"
 help-zscheme-define =   (define x 12)             definițiile persistă în sesiunea curentă de autentificare
-help-zscheme-doc = Documentație: https://github.com/bahner/rust-ma-zscheme
+help-zscheme-doc = Documentație: https://github.com/ma-dojo/rust-ma-zscheme
 
 
 help-aliases-qr =   .my.aliases.<name>!qr         open camera QR input and set alias/value
 
 passphrase-placeholder = This password is your only defense against the Dark Arts!
 error-passphrase-too-short = passphrase must be at least 20 characters
-profile-empty-z-warning = Avertisment: .z este gol — profilul tău nu poate funcționa fără o sursă zscheme. Vezi https://github.com/bahner/zscheme
+profile-empty-z-warning = Avertisment: .z este gol — profilul tău nu poate funcționa fără o sursă zscheme. Vezi https://github.com/ma-dojo/zscheme

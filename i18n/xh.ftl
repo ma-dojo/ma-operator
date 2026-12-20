@@ -265,7 +265,7 @@ help-ma-intro = Igumbi le-間 yindawo ephakathi kwezazisi ze-間. ma yenza ezo z
 help-ma-command =   .ma: did:ma:… / .ma   khetha okanye upapashe nge-間 runtime yakho oyithembileyo
 help-ma-publish =   .my.identity!publish @ma     papasha uxwebhu lwakho lwe-DID ukuze abanye bafumane izitshixo zakho ne-endpoint yakho
 help-ma-security = Umda wokuthembela ocacileyo ngowakho 間 runtime kunye ne-IPFS Desktop/Kubo yakho. I-publisher ekude inganceda, kodwa ngoko uxhomekeke kwinkonzo yomnye umntu.
-help-ma-links = IPFS Desktop: https://docs.ipfs.tech/install/ipfs-desktop/  間 runtime: https://github.com/bahner/ma-runtime
+help-ma-links = IPFS Desktop: https://docs.ipfs.tech/install/ipfs-desktop/  間 runtime: https://github.com/ma-dojo/rust-ma-runtime
 help-ma-entry-topic =   .help/ma/entry             indlela yokungena kwigumbi le-間
 
 # ── Help text — ma-space entry ────────────────────────────────────────────
@@ -444,11 +444,11 @@ help-header-zscheme-topic = ── zscheme ────────────�
 help-zscheme-intro = zscheme ivavanya iintetho ze-Scheme ezifakwe kwimiyalelo ye-operator ize ifake isiphumo emgceni phambi kokuthumela.
 help-zscheme-inline =   > say 7 + 5 = (+ 7 5)    umzekelo osemgceni; ithumela "say 7 + 5 = 12"
 help-zscheme-define =   (define x 12)             iinkcazelo zihlala kwiseshoni yokungena yangoku
-help-zscheme-doc = Amaxwebhu: https://github.com/bahner/rust-ma-zscheme
+help-zscheme-doc = Amaxwebhu: https://github.com/ma-dojo/rust-ma-zscheme
 
 
 help-aliases-qr =   .my.aliases.<name>!qr         open camera QR input and set alias/value
 
 passphrase-placeholder = This password is your only defense against the Dark Arts!
 error-passphrase-too-short = passphrase must be at least 20 characters
-profile-empty-z-warning = Isilumkiso: .z akukho nto — iprofayile yakho ayinakusebenza ngaphandle komthombo we-zscheme. Jonga https://github.com/bahner/zscheme
+profile-empty-z-warning = Isilumkiso: .z akukho nto — iprofayile yakho ayinakusebenza ngaphandle komthombo we-zscheme. Jonga https://github.com/ma-dojo/zscheme

@@ -258,7 +258,7 @@ help-ma-intro = Der 間-Raum ist der Raum zwischen 間-Identitäten. ma sorgt da
 help-ma-command =   .ma: did:ma:… / .ma   wähle oder veröffentliche über deine vertrauenswürdige 間-Runtime
 help-ma-publish =   .my.identity!publish @ma     dein DID-Dokument veröffentlichen, damit andere deine Schlüssel und deinen Endpoint auflösen können
 help-ma-security = Die klarste Vertrauensgrenze ist dein eigener 間-Runtime mit deinem eigenen IPFS Desktop/Kubo. Ein entfernter Publisher kann nützlich sein, aber dann verlässt du dich auf den Dienst einer anderen Person.
-help-ma-links = IPFS Desktop: https://docs.ipfs.tech/install/ipfs-desktop/  間 runtime: https://github.com/bahner/ma-runtime
+help-ma-links = IPFS Desktop: https://docs.ipfs.tech/install/ipfs-desktop/  間 runtime: https://github.com/ma-dojo/rust-ma-runtime
 help-ma-entry-topic =   .help/ma/entry             wie du den 間-Raum betrittst
 
 # ── Help text — ma-space entry ────────────────────────────────────────────
@@ -434,11 +434,11 @@ help-header-zscheme-topic = ── zscheme ────────────�
 help-zscheme-intro = zscheme wertet Scheme-Ausdrücke aus, die in operator-Befehle eingebettet sind, und fügt das Ergebnis vor dem Senden in die Zeile ein.
 help-zscheme-inline =   > say 7 + 5 = (+ 7 5)    eingebettetes Beispiel; sendet "say 7 + 5 = 12"
 help-zscheme-define =   (define x 12)             Definitionen bleiben für die aktuelle Login-Sitzung erhalten
-help-zscheme-doc = Dokumentation: https://github.com/bahner/rust-ma-zscheme
+help-zscheme-doc = Dokumentation: https://github.com/ma-dojo/rust-ma-zscheme
 
 
 help-aliases-qr =   .my.aliases.<name>!qr         open camera QR input and set alias/value
 
 passphrase-placeholder = This password is your only defense against the Dark Arts!
 error-passphrase-too-short = passphrase must be at least 20 characters
-profile-empty-z-warning = Warnung: .z ist leer — dein Profil kann ohne eine zscheme-Quelle nicht funktionieren. Siehe https://github.com/bahner/zscheme
+profile-empty-z-warning = Warnung: .z ist leer — dein Profil kann ohne eine zscheme-Quelle nicht funktionieren. Siehe https://github.com/ma-dojo/zscheme

@@ -45,7 +45,7 @@ automatically; `.z!publish` remains available for explicit public sharing. An
 empty `.z` clears `.my.z` and prints a warning. The content is public and not
 linked from the DID document, but it is not secret, so do not store passwords,
 keys, or other secrets there. A profile cannot work without a zscheme source;
-see https://github.com/bahner/zscheme.
+see https://github.com/ma-dojo/zscheme.
 
 ## Why did `(display "some text")` delete my key?
 

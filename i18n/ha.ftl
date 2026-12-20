@@ -265,7 +265,7 @@ help-ma-intro = Dakin 間 shi ne fili tsakanin shaidun 間. ma yana sa waɗannan
 help-ma-command =   .ma: did:ma:… / .ma   zaɓi ko wallafa ta 間 runtime ɗinka amintacce
 help-ma-publish =   .my.identity!publish @ma     wallafa takardar DID ɗinka domin wasu su gano maɓallanka da endpoint ɗinka
 help-ma-security = Iyakar amincewa mafi bayyana ita ce 間 runtime naka tare da IPFS Desktop/Kubo naka. Publisher na nesa na iya amfani, amma a lokacin kana dogaro da sabis na wani.
-help-ma-links = IPFS Desktop: https://docs.ipfs.tech/install/ipfs-desktop/  間 runtime: https://github.com/bahner/ma-runtime
+help-ma-links = IPFS Desktop: https://docs.ipfs.tech/install/ipfs-desktop/  間 runtime: https://github.com/ma-dojo/rust-ma-runtime
 help-ma-entry-topic =   .help/ma/entry             yadda ake shiga ɗakin 間
 
 # ── Help text — ma-space entry ────────────────────────────────────────────
@@ -444,11 +444,11 @@ help-header-zscheme-topic = ── zscheme ────────────�
 help-zscheme-intro = zscheme yana kimanta maganganun Scheme da aka saka cikin umarnin operator, sannan ya saka sakamakon cikin layin kafin a aika.
 help-zscheme-inline =   > say 7 + 5 = (+ 7 5)    misalin cikin layi; yana aika "say 7 + 5 = 12"
 help-zscheme-define =   (define x 12)             ma’anoni suna ci gaba a zaman shiga na yanzu
-help-zscheme-doc = Takardu: https://github.com/bahner/rust-ma-zscheme
+help-zscheme-doc = Takardu: https://github.com/ma-dojo/rust-ma-zscheme
 
 
 help-aliases-qr =   .my.aliases.<name>!qr         open camera QR input and set alias/value
 
 passphrase-placeholder = This password is your only defense against the Dark Arts!
 error-passphrase-too-short = passphrase must be at least 20 characters
-profile-empty-z-warning = Gargaɗi: .z fanko ne — bayanan martabarku ba za su iya aiki ba tare da tushen zscheme ba. Duba https://github.com/bahner/zscheme
+profile-empty-z-warning = Gargaɗi: .z fanko ne — bayanan martabarku ba za su iya aiki ba tare da tushen zscheme ba. Duba https://github.com/ma-dojo/zscheme

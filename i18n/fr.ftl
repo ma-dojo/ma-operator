@@ -258,7 +258,7 @@ help-ma-intro = La salle 間 est l’espace entre les identités 間. ma permet 
 help-ma-command =   .ma: did:ma:… / .ma   sélectionner ou publier via votre runtime 間 de confiance
 help-ma-publish =   .my.identity!publish @ma     publier ton document DID pour que les autres résolvent tes clés et ton endpoint
 help-ma-security = La limite de confiance la plus claire est ton propre runtime 間 avec ton propre IPFS Desktop/Kubo. Un publisher distant peut être utile, mais tu dépends alors du service de quelqu’un d’autre.
-help-ma-links = IPFS Desktop: https://docs.ipfs.tech/install/ipfs-desktop/  間 runtime: https://github.com/bahner/ma-runtime
+help-ma-links = IPFS Desktop: https://docs.ipfs.tech/install/ipfs-desktop/  間 runtime: https://github.com/ma-dojo/rust-ma-runtime
 help-ma-entry-topic =   .help/ma/entry             comment entrer dans la salle 間
 
 # ── Help text — ma-space entry ────────────────────────────────────────────
@@ -434,11 +434,11 @@ help-header-zscheme-topic = ── zscheme ────────────�
 help-zscheme-intro = zscheme évalue les expressions Scheme intégrées aux commandes operator et insère le résultat dans la ligne avant son envoi.
 help-zscheme-inline =   > say 7 + 5 = (+ 7 5)    exemple intégré ; envoie "say 7 + 5 = 12"
 help-zscheme-define =   (define x 12)             les définitions persistent pendant la session de connexion actuelle
-help-zscheme-doc = Documentation : https://github.com/bahner/rust-ma-zscheme
+help-zscheme-doc = Documentation : https://github.com/ma-dojo/rust-ma-zscheme
 
 
 help-aliases-qr =   .my.aliases.<name>!qr         open camera QR input and set alias/value
 
 passphrase-placeholder = This password is your only defense against the Dark Arts!
 error-passphrase-too-short = passphrase must be at least 20 characters
-profile-empty-z-warning = Avertissement : .z est vide — votre profil ne peut pas fonctionner sans une source zscheme. Voir https://github.com/bahner/zscheme
+profile-empty-z-warning = Avertissement : .z est vide — votre profil ne peut pas fonctionner sans une source zscheme. Voir https://github.com/ma-dojo/zscheme
