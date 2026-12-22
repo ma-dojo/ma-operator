@@ -1007,11 +1007,12 @@ delegated-routing entry cannot shadow a fresh DID document.
 `make js-bundle` stamps the `?v=` cache-busting hash onto the loader's `.src` in
 `index.html` (there is no `<script src>` tag for `ipfs.js`).
 
-The shim creates its own `createVerifiedFetch` instance with the gateway pair
-Helia's HTTP transport recommends (`trustless-gateway.link` and
-`4everland.io`), plus `gateway.pinata.cloud`, rather than verified-fetch's
-single default gateway. One unavailable recursive gateway must not take down
-every public read.
+The shim creates its own `createVerifiedFetch` instance using the
+ma-controlled public gateway `https://ipfs.xn--nf5a.link`
+(`ma_core::constants::DEFAULT_IPFS_GATEWAY_URL`), with Pinata's public gateway
+(`https://gateway.pinata.cloud`) as a fallback if the ma gateway is down,
+rather than verified-fetch's default. verified-fetch still falls back to
+delegated routing and bitswap providers when a gateway does not answer.
 
 It also filters exactly one benign unhandled rejection:
 `@helia/delegated-routing-v1-http-api-client` calls `body.cancel()` on an

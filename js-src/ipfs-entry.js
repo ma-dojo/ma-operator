@@ -42,13 +42,13 @@ window.addEventListener("unhandledrejection", (event) => {
     }
 });
 
-// verified-fetch's singleton defaults to a single recursive gateway
-// (`https://trustless-gateway.link`). One unavailable gateway must not take the
-// whole public path down, so use Helia's recommended pair plus Pinata's
-// trustless gateway and let the block broker race them.
+// Use the ma-controlled public gateway built into ma-core
+// (`ma_core::constants::DEFAULT_IPFS_GATEWAY_URL`), with Pinata's public
+// gateway as a fallback in case the ma gateway is down. verified-fetch still
+// falls back to delegated routing and bitswap providers when a gateway does
+// not answer.
 const PUBLIC_GATEWAYS = [
-    "https://trustless-gateway.link",
-    "https://4everland.io",
+    "https://ipfs.xn--nf5a.link",
     "https://gateway.pinata.cloud",
 ];
 
